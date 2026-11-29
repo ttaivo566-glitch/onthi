@@ -57,7 +57,7 @@ select:focus,input:focus,textarea:focus{outline:2px solid var(--pri);outline-off
 .banner{background:var(--warn-l);border:1px solid #f0d37a;border-radius:12px;padding:8px 12px;font-size:.9rem;margin-bottom:14px}
 
 /* Overview box (auto-scrolling list) */
-.ov{--ovh:280px;position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);max-height:var(--ovh);overflow:hidden;margin:4px 0 16px}
+.ov{--ovh:230px;position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);max-height:var(--ovh);overflow:hidden;margin:4px 0 16px}
 .ov.run{height:var(--ovh)}
 .ov::before,.ov::after{content:"";position:absolute;left:0;right:0;height:26px;z-index:2;pointer-events:none;opacity:0;transition:opacity .2s}
 .ov.run::before,.ov.run::after{opacity:1}
@@ -67,13 +67,13 @@ select:focus,input:focus,textarea:focus{outline:2px solid var(--pri);outline-off
 .ov.run .ov-track{animation:ovscroll var(--dur,30s) linear infinite}
 .ov.run:hover .ov-track,.ov.run.hold .ov-track{animation-play-state:paused}
 @keyframes ovscroll{from{transform:translateY(0)}to{transform:translateY(-50%)}}
-.ov-row{display:flex;align-items:baseline;gap:14px;padding:15px 20px;border-bottom:1px solid #edf0f4}
-.ov-name{flex:1;min-width:0;font-weight:700;font-size:1.15rem;line-height:1.35;overflow-wrap:anywhere;word-break:break-word}
-.ov-count{white-space:nowrap;font-weight:300;font-size:.92rem;color:var(--muted)}
-.ov-count b{font-weight:300;font-size:1.05rem;color:var(--ink)}
+.ov-row{display:flex;align-items:baseline;gap:12px;padding:10px 16px;border-bottom:1px solid #edf0f4}
+.ov-name{flex:1;min-width:0;font-weight:700;font-size:.95rem;line-height:1.35;overflow-wrap:anywhere;word-break:break-word}
+.ov-count{white-space:nowrap;font-weight:300;font-size:.78rem;color:var(--muted)}
+.ov-count b{font-weight:300;font-size:.88rem;color:var(--ink)}
 .ov-row.gen{background:var(--pri-l)}
 .ov-row.gen .ov-name{color:var(--pri-d)}
-@media (max-width:520px){.ov{--ovh:240px}.ov-row{padding:13px 16px}.ov-name{font-size:1.05rem}}
+@media (max-width:520px){.ov{--ovh:200px}.ov-row{padding:9px 14px}.ov-name{font-size:.9rem}}
 @media (prefers-reduced-motion:reduce){.ov.run .ov-track{animation:none}.ov.run{overflow-y:auto}.ov-clone{display:none}}
 
 /* Question blocks */
@@ -160,9 +160,13 @@ select:focus,input:focus,textarea:focus{outline:2px solid var(--pri);outline-off
 .gutter div.err{background:var(--bad);color:#fff;border-radius:3px}
 .editor textarea{flex:1;border:0;resize:none;padding:8px 10px;font:14px/22px ui-monospace,Consolas,Menlo,monospace;white-space:pre;overflow:auto;outline:none;color:var(--ink)}
 .errs{margin-top:12px}
-.err-item{display:flex;gap:10px;align-items:center;background:var(--bad-l);border:1px solid #f0b4b4;border-radius:12px;padding:8px 12px;margin-bottom:6px}
+.err-item{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--bad-l);border:1px solid #f0b4b4;border-radius:12px;padding:8px 12px;margin-bottom:6px}
 .err-item .ln{font-weight:700;color:var(--bad);white-space:nowrap}
-.err-item .msg{flex:1;font-size:.93rem}
+.err-item .msg{flex:1;min-width:160px;font-size:.93rem}
+.chipcol{display:flex;flex-wrap:wrap;gap:6px}
+.linechip{border:0;border-radius:999px;padding:3px 11px;font-weight:700;font-size:.82rem;background:var(--bad);color:#fff}
+.linechip.ref{background:var(--warn);color:#2b2100}
+.gutter div.ref{background:var(--warn);color:#2b2100;border-radius:3px}
 .okbox{background:var(--ok-l);border:1px solid #9bd8b3;border-radius:12px;padding:8px 12px;margin-top:12px}
 .sample{font:13px/1.5 ui-monospace,Consolas,Menlo,monospace;background:#f1f4f8;border-radius:12px;padding:10px 12px;white-space:pre-wrap;margin:0 0 14px}
 @media (max-width:520px){ .exambar .info{display:none} .editor{height:300px} }
@@ -246,9 +250,9 @@ function parseInput(text, subjectId, excludeId) {
   const errors = [], items = [];
   let cur = null;
   const existing = new Map();
-  DB.questions.filter(q => q.s === subjectId && q.id !== excludeId).forEach(q => existing.set(norm(q.q), true));
+  DB.questions.filter(q => q.s === subjectId).forEach((q, i) => { if (q.id !== excludeId) existing.set(norm(q.q), i + 1); });
   const seen = new Map();
-  const err = (line, msg) => errors.push({ line, msg });
+  const err = (line, msg, refs) => errors.push({ line, msg, refs: refs || [line] });
   const missing = c => err(c.line, `Câu bắt đầu ở dòng ${c.line} chưa có dòng đáp án "a:" (ví dụ  a:2). Hãy thêm "a:" sau các đáp án.`);
 
   for (let i = 0; i < lines.length; i++) {
@@ -268,16 +272,16 @@ function parseInput(text, subjectId, excludeId) {
       const c = cur; cur = null;
       if (c.skip) continue;
       let ok = true;
-      if (c.opts.length !== OPT_COUNT) { err(n, `Câu ở dòng ${c.line} có ${c.opts.length} đáp án, cần đúng ${OPT_COUNT} đáp án.`); ok = false; }
+      if (c.opts.length !== OPT_COUNT) { err(n, `Câu ở dòng ${c.line} có ${c.opts.length} đáp án, cần đúng ${OPT_COUNT} đáp án.`, [n, c.line]); ok = false; }
       const v = a[1].trim();
-      if (!/^\d+$/.test(v)) { err(n, `Sau "a:" phải là một số (thứ tự đáp án đúng, từ 1 đến ${OPT_COUNT}), bạn ghi: "${v}".`); ok = false; }
-      else if (+v < 1 || +v > c.opts.length) { err(n, `"a:${v}" nằm ngoài khoảng đáp án (câu ở dòng ${c.line} có ${c.opts.length} đáp án).`); ok = false; }
+      if (!/^\d+$/.test(v)) { err(n, `Sau "a:" phải là một số (thứ tự đáp án đúng, từ 1 đến ${OPT_COUNT}), bạn ghi: "${v}".`, [n, c.line]); ok = false; }
+      else if (+v < 1 || +v > c.opts.length) { err(n, `"a:${v}" nằm ngoài khoảng đáp án (câu ở dòng ${c.line} có ${c.opts.length} đáp án).`, [n, c.line]); ok = false; }
       const keys = c.opts.map(o => norm(o.text));
-      keys.forEach((k, ix) => { if (keys.indexOf(k) !== ix) { err(c.opts[ix].line, `Đáp án trùng với đáp án ở dòng ${c.opts[keys.indexOf(k)].line}.`); ok = false; } });
+      keys.forEach((k, ix) => { if (keys.indexOf(k) !== ix) { err(c.opts[ix].line, `Hai đáp án trùng nhau trong cùng một câu.`, [c.opts[ix].line, c.opts[keys.indexOf(k)].line]); ok = false; } });
       const key = norm(c.q);
-      if (existing.has(key)) { err(c.line, 'Câu hỏi đã có sẵn trong môn này (trùng).'); ok = false; }
-      else if (seen.has(key)) { err(c.line, `Câu hỏi trùng với câu ở dòng ${seen.get(key)} trong phần đang soạn.`); ok = false; }
-      seen.set(key, c.line);
+      if (existing.has(key)) { err(c.line, `Câu hỏi trùng với câu số ${existing.get(key)} đã lưu trong môn này (xem ở mục Sửa / xoá câu hỏi).`); ok = false; }
+      else if (seen.has(key)) { err(c.line, `Hai câu hỏi trùng nhau trong phần đang soạn.`, [c.line, seen.get(key)]); ok = false; }
+      if (!seen.has(key)) seen.set(key, c.line);
       if (ok) items.push({ id: uid(), s: subjectId, sh: c.flag === '0', q: c.q, o: c.opts.map(o => o.text), a: +v - 1 });
       continue;
     }
@@ -297,7 +301,7 @@ function greeting() { const h = new Date().getHours(); return h < 11 ? 'Chào bu
 
 /* ================= TRANG CHỦ ================= */
 function ovRows() {
-  let h = `<div class="ov-row gen"><div class="ov-name">Tất cả môn thi</div><div class="ov-count"><b>${DB.subjects.length}</b> môn · <b>${DB.questions.length}</b> câu hỏi</div></div>`;
+  let h = '';
   if (!DB.subjects.length) h += `<div class="ov-row"><div class="ov-name" style="font-weight:500;color:var(--muted)">Chưa có môn thi nào</div></div>`;
   DB.subjects.forEach(s => { h += `<div class="ov-row"><div class="ov-name">${esc(s.name)}</div><div class="ov-count"><b>${countOf(s.id)}</b> câu hỏi</div></div>`; });
   return h;
@@ -308,7 +312,7 @@ function setupOverview() {
   const list = $('#ovl'), track = $('#ovt');
   box.classList.remove('run'); box.style.removeProperty('--dur');
   track.querySelectorAll('.ov-clone').forEach(e => e.remove());
-  const h = list.offsetHeight, max = parseFloat(getComputedStyle(box).maxHeight) || 280;
+  const h = list.offsetHeight, max = parseFloat(getComputedStyle(box).maxHeight) || 230;
   if (h > max + 2) {
     const c = list.cloneNode(true); c.removeAttribute('id'); c.classList.add('ov-clone'); c.setAttribute('aria-hidden', 'true');
     track.appendChild(c);
@@ -444,7 +448,8 @@ let errLines = new Set(), checked = false, taStore = '';
 function renderGutter(errs) {
   const n = ($('#ta').value.split('\n').length);
   errLines = new Set(errs.map(e => e.line));
-  $('#gut').innerHTML = Array.from({ length: n }, (_, i) => `<div class="${errLines.has(i + 1) ? 'err' : ''}">${i + 1}</div>`).join('');
+  const refLines = new Set(errs.flatMap(e => e.refs || []));
+  $('#gut').innerHTML = Array.from({ length: n }, (_, i) => `<div class="${errLines.has(i + 1) ? 'err' : refLines.has(i + 1) ? 'ref' : ''}">${i + 1}</div>`).join('');
   syncGut();
 }
 function syncGut() { const g = $('#gut'), t = $('#ta'); if (g && t) g.scrollTop = t.scrollTop; }
@@ -455,7 +460,7 @@ function showReport(r) {
   if (!$('#ta').value.trim()) { box.innerHTML = ''; return; }
   if (r.errors.length) {
     box.innerHTML = `<div class="errs"><b style="color:var(--bad)">Phát hiện ${r.errors.length} lỗi — chưa thể lưu</b>` +
-      r.errors.map(e => `<div class="err-item"><span class="ln">Dòng ${e.line}</span><span class="msg">${esc(e.msg)}</span><button class="btn warn sm" onclick="fixLine(${e.line})">Sửa lỗi</button></div>`).join('') + `</div>`;
+      r.errors.map(e => `<div class="err-item"><div class="chipcol">${(e.refs || [e.line]).map((l, ix) => `<button class="linechip ${ix ? 'ref' : ''}" onclick="fixLine(${l})">Dòng ${l}</button>`).join('')}</div><span class="msg">${esc(e.msg)}</span><button class="btn warn sm" onclick="fixLine(${e.line})">Sửa lỗi</button></div>`).join('') + `</div>`;
   } else {
     box.innerHTML = `<div class="okbox">✔ Hợp lệ: ${r.items.length} câu hỏi sẵn sàng để lưu.</div>`;
   }
@@ -463,9 +468,11 @@ function showReport(r) {
 function fixLine(n) {
   const ta = $('#ta'), lines = ta.value.split('\n');
   let start = 0; for (let i = 0; i < n - 1; i++) start += lines[i].length + 1;
-  ta.focus(); ta.setSelectionRange(start, start + (lines[n - 1] || '').length);
-  ta.scrollTop = Math.max(0, (n - 4) * 22); syncGut();
-  window.scrollTo({ top: ta.getBoundingClientRect().top + scrollY - 80, behavior: 'smooth' });
+  ta.focus({ preventScroll: true });
+  ta.setSelectionRange(start, start + (lines[n - 1] || '').length);
+  ta.scrollTop = Math.max(0, (n - 1) * 22 - ta.clientHeight / 2 + 11);   // nhảy thẳng, không cuộn mượt
+  syncGut();
+  if (!$('#modal')) window.scrollTo({ top: ta.getBoundingClientRect().top + scrollY - 80, behavior: 'instant' });
 }
 function loadTxt(inp) {
   const f = inp.files && inp.files[0]; if (!f) return;
