@@ -12886,6 +12886,3893 @@
     "Sự tối ưu hóa giữa độ xuyên sâu và độ phân giải"
    ],
    "a": 3
+  },
+  {
+   "id": "mx17207pjv73c",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin α thông thường có hai nhóm chức đặc trưng nào?",
+   "o": [
+    "Nhóm amino và nhóm carboxyl",
+    "Nhóm aldehyd và nhóm hydroxyl",
+    "Nhóm ceton và nhóm ester",
+    "Nhóm ether và nhóm phosphate"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pak6q6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin trung tính là những acid amin có:",
+   "o": [
+    "Số nhóm -NH2 nhiều hơn số nhóm -COOH",
+    "Số nhóm -NH2 bằng số nhóm -COOH",
+    "Số nhóm -NH2 ít hơn số nhóm -COOH",
+    "R là gốc hydrocarbon"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207pdvrb7",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin acid là những acid amin:",
+   "o": [
+    "Gốc R có một nhóm -NH2",
+    "Gốc R có một nhóm -OH",
+    "Số nhóm -COOH nhiều hơn số nhóm -NH2",
+    "Số nhóm -NH2 nhiều hơn số nhóm -COOH"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207p58kxa",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin base là những acid amin:",
+   "o": [
+    "Số nhóm -NH2 nhiều hơn số nhóm -COOH",
+    "Số nhóm -NH2 ít hơn số nhóm -COOH",
+    "Chỉ có nhóm -NH2, không có nhóm -COOH",
+    "Tác dụng được với các acid, không tác dụng với base"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pap0ya",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Công thức cấu tạo C6H5-CH2-CH(NH2)-COOH là của amino acid nào:",
+   "o": [
+    "Serin",
+    "Threonin",
+    "Tyrosin",
+    "Phenylalanin"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207pdiv2y",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Công thức cấu tạo imidazole-CH2-CH2-NH2 là của chất nào:",
+   "o": [
+    "Tryptophan",
+    "Histamin",
+    "Phenylalanin",
+    "Histidin"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207pwi3nl",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Công thức cấu tạo HO-C6H4-CH2-CH(NH2)-COOH là của amino acid nào:",
+   "o": [
+    "Tyrosin",
+    "Threonin",
+    "Phenylalanin",
+    "Serin"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207p87irs",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dãy nào sau đây chỉ gồm các acid amin có mạch bên không mang điện ở pH sinh lý?",
+   "o": [
+    "Ala, Thr, Val, Asp, Leu",
+    "Gly, Val, Leu, Ile, Cys",
+    "Gly, Val, Glu, Ala, Ser",
+    "Leu, Ile, Gly, Glu, Cys"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p60lhv",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Những acid amin sau được xếp vào nhóm acid amin vòng:",
+   "o": [
+    "Thr, Cys, Ile, Leu, Phe",
+    "Phe, Tyr, Trp, His, Pro",
+    "Phe, Trp, His, Pro, Met",
+    "Asp, Asn, Glu, Gln, Tyr"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207pyvfe0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin có thể: 1. Phản ứng chỉ với acid; 2. Phản ứng chỉ với base; 3. Vừa phản ứng với acid vừa phản ứng với base; 4. Tác dụng với Ninhydrin; 5. Cho phản ứng Molisch. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2",
+    "2, 3",
+    "3, 4",
+    "4, 5"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pbtv7q",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các acid amin sau là những acid amin cơ thể người không tự tổng hợp được (acid amin cần thiết):",
+   "o": [
+    "Val, Leu, Ile, Thr, Met, Phe, Trp, Lys, His",
+    "Gly, Val, Ile, Thr, Met, Phe, Trp, Cys",
+    "Val, Leu, Ile, Thr, Met, Phe, Tyr, Pro",
+    "Leu, Ile, His, Thr, Met, Trp, Arg, Tyr"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207p5digv",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Protein có một số đặc điểm cấu tạo như sau: 1. Có cấu trúc bậc 1 do những acid amin nối với nhau bằng liên kết peptid; 2. Có cấu trúc bậc 1 do những acid amin nối với nhau bằng liên kết este; 3. Có cấu trúc bậc 2 do những acid amin nối với nhau bằng liên kết peptid; 4. Có cấu trúc bậc 2, được giữ vững bởi liên kết hydro; 5. Có cấu trúc bậc 3 và một số có cấu trúc bậc 4. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2, 3",
+    "2, 3, 4",
+    "1, 3, 4",
+    "1, 4, 5"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207pi4i7b",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Liên kết nào trực tiếp nối các gốc acid amin trong chuỗi polypeptid?",
+   "o": [
+    "Liên kết ester",
+    "Liên kết glycosid",
+    "Liên kết peptid",
+    "Liên kết phosphodiester"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207p8ajtl",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các liên kết sau gặp trong phân tử protein:",
+   "o": [
+    "Este, peptid, hydro, kỵ nước, ion",
+    "Peptid, disulfua, hydro, kỵ nước, ion",
+    "Peptid, disulfua, hydro, ete, ion",
+    "Peptid, disulfua, hydro, ete, este"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207plj9vg",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym xúc tác cho phản ứng trao đổi nhóm amin: 1. Có coenzym là pyridoxal phosphat; 2. Có coenzym là Thiamin pyrophosphat; 3. Có coenzym là NAD+; 4. Được gọi với tên chung là Transaminase; 5. Được gọi với tên chung là Dehydrogenase. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2",
+    "1, 4",
+    "3, 4",
+    "1, 5"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207pxyiwl",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm khử amin oxy hóa của một acid amin gồm: 1. Amin; 2. Acid α cetonic; 3. NH3; 4. Acid carboxylic; 5. Aldehyd. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2",
+    "2, 3",
+    "3, 4",
+    "4, 5"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p2s1q9",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình urê, chất tham gia nối tiếp sau Citrullin và Aspartat để tạo Arginosuccinat là chất điền vào chỗ trống:",
+   "o": [
+    "Malat",
+    "Arginin",
+    "Histidin",
+    "Succinat"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p5rq77",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong cơ thể, Alanin và Aspartat được tổng hợp bằng cách: 1. Oxaloacetat + Glutamat -(GOT)-> Aspartat + α Cetoglutarat; 2. Oxalat + Glutamat -(GOT)-> Aspartat + α Cetoglutarat; 3. Malat + Glutamat -(GOT)-> Aspartat + α Cetoglutarat; 4. Pyruvat + Glutamat -(GPT)-> Alanin + α Cetoglutarat; 5. Succinat + Glutamat -(GPT)-> Alanin + α Cetoglutarat. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2",
+    "2, 3",
+    "3, 4",
+    "1, 4"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207p1ek3q",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong các nhóm protein sau, loại nào có cấu tạo là protein tạp:",
+   "o": [
+    "Collagen, Albumin, Lipoprotein, Keratin",
+    "Glucoprotein, Flavoprotein, Nucleoprotein, Lipoprotein",
+    "Collagen, Lipoprotein, Globulin, Cromoprotein",
+    "Keratin, Globulin, Glucoprotein, Metaloprotein"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p1zv00",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phản ứng đặc trưng dùng để nhận biết peptid, protein là:",
+   "o": [
+    "Phản ứng Ninhydrin",
+    "Phản ứng Molish",
+    "Phản ứng Biurê",
+    "Phản ứng thuỷ phân"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207ptssim",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "γ Amino Butyric Acid (GABA) là: 1. Sản phẩm khử amin của Acid glutamic; 2. Sản phẩm khử carboxyl của Acid glutamic; 3. Có tác dụng dãn mạch, tăng tính thấm thành mạch; 4. Chất có trong chất xám tế bào thần kinh, cần thiết cho hoạt động của neuron; 5. Không có tác dụng sinh học. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2",
+    "2, 3",
+    "2, 4",
+    "2, 5"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pr2f6z",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "NH3 sẽ chuyển hoá theo những con đường sau: 1. Được đào thải nguyên vẹn ra nước tiểu; 2. Tham gia phản ứng amin hoá, kết hợp acid α cetonic để tổng hợp lại acid amin; 3. Ở gan được tổng hợp thành urê theo máu đến thận và thải ra nước tiểu; 4. Tham gia phản ứng trao đổi amin; 5. Ở thận NH3 được đào thải dưới dạng NH4+. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2, 3",
+    "2, 3, 4",
+    "2, 3, 5",
+    "3, 4, 5"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207phyluv",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid α cetonic sẽ chuyển hoá theo những con đường sau: 1. Kết hợp với NH3 để tổng hợp trở lại thành acid amin; 2. Tham gia vào chu trình urê; 3. Được sử dụng để tổng hợp glucose, glycogen; 4. Kết hợp với Arginin để tạo thành Creatinin; 5. Một số acid α cetonic bị khử carboxyl để tạo thành acid béo. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pjqx3c",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Serotonin: 1. Được tổng hợp từ acid amin Tyrosin; 2. Được tổng hợp từ acid amin Tryptophan; 3. Có tác dụng tăng tính thấm thành mạch; 4. Có tác dụng gây co mạch và tăng huyết áp; 5. Được đào thải ở nước tiểu. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2",
+    "2, 3",
+    "2, 4",
+    "3, 5"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pjptx3",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong viêm gan siêu vi cấp tính, có sự thay đổi hoạt độ các enzym sau:",
+   "o": [
+    "GOT tăng, GPT tăng, GOT > GPT",
+    "GOT tăng, GPT tăng, GPT > GOT",
+    "GOT và GPT tăng mức độ như nhau",
+    "GOT và GPT không tăng"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p4y8in",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dạng vận chuyển của NH3 trong máu là:",
+   "o": [
+    "NH4+",
+    "Acid glutamic",
+    "Glutamin",
+    "Urê"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207ps6n2d",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chu trình Urê liên quan với chu trình Krebs qua phân tử:",
+   "o": [
+    "Aspartat",
+    "Ornitin",
+    "Oxaloacetat",
+    "Succinat"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pfqxan",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Liên kết cộng hóa trị đóng vai trò quan trọng trong việc duy trì cấu trúc bậc 3 của protein là:",
+   "o": [
+    "Liên kết hydro",
+    "Liên kết ion",
+    "Liên kết disulfua",
+    "Liên kết peptid"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pghc5f",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Histamin: 1. Là sản phẩm khử carboxyl của Histidin; 2. Là sản phẩm trao đổi amin của Histidin; 3. Có tác dụng tăng tính thấm màng tế bào, kích ứng gây mẫn ngứa; 4. Là sản phẩm khử amin oxy hóa của Histidin; 5. Là một amin có gốc R đóng vòng. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 5",
+    "1, 4, 5"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pctmrh",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "GPT xúc tác trao đổi nhóm amin cho phản ứng sau:",
+   "o": [
+    "Alanin + α Cetoglutarat -> Pyruvat + Glutamat",
+    "Alanin + Oxaloacetat",
+    "Aspartat + α Cetoglutarat",
+    "Aspartat + Phenylpyruvat"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pbc4rm",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme thủy phân protein thuộc nhóm endopeptidase:",
+   "o": [
+    "Pepsin",
+    "Carboxypeptidase",
+    "Aminopeptidase",
+    "Dipeptidase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pg83hi",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme hoạt động ở pH 1-2:",
+   "o": [
+    "Trypsinogen",
+    "Pepsin",
+    "Trypsin",
+    "Pepsinogen"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p24yjx",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme nào sau đây được tiết từ tụy dưới dạng tiền enzyme và tham gia tiêu hóa protein ở ruột non?",
+   "o": [
+    "Pepsin",
+    "Aminopeptidase",
+    "Carboxypeptidase",
+    "Cathepsin B"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207p62apx",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme sau đây là protease chủ yếu của lysosome:",
+   "o": [
+    "Cathepsin B",
+    "Trypsin",
+    "Chymotrypsin",
+    "Pepsin"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207p424jb",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Tiêu hóa protein ở dạ dày tạo thành:",
+   "o": [
+    "Acid amin, peptid, Nitơ",
+    "Proteose, pepton, polypeptid",
+    "Proteose, amin, urê",
+    "Peptid, pepton, Nitơ"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p1uqdb",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Transaminase xúc tác cho phản ứng:",
+   "o": [
+    "Chuyển amin",
+    "Khử amin",
+    "Amin hóa",
+    "Chuyên chở NH3"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pkh50r",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Transaminase có nhiều ở:",
+   "o": [
+    "Mắt",
+    "Gan, tim",
+    "Nhân tế bào",
+    "Tế bào chất"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207pv2f29",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong bệnh nhồi máu cơ tim:",
+   "o": [
+    "GOT/GPT = 1",
+    "GOT/GPT < 1",
+    "GOT/GPT > 1",
+    "Không thay đổi giá trị GOT và GPT"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pkus94",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme xúc tác cho phản ứng khử amin trực tiếp L-glutamat:",
+   "o": [
+    "Dehydrogenase, coenzyme là NAD+",
+    "Dehydrogenase, coenzyme là FMN",
+    "Transaminase, coenzyme là NAD+",
+    "Transaminase, coenzyme là FMN"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pd3zrx",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phản ứng khử amin gián tiếp gồm 2 phản ứng:",
+   "o": [
+    "Chuyên chở NH3 và khử amin",
+    "Chuyển amin và khử amin",
+    "Amin hóa và khử amin",
+    "Khử amin và khử amin"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207poak31",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Yếu tố nào sau đây có thể làm tăng nồng độ urê máu ở người có chức năng gan và thận bình thường?",
+   "o": [
+    "Giảm lượng protein trong khẩu phần ăn.",
+    "Giảm quá trình dị hóa acid amin.",
+    "Tăng lượng protein trong khẩu phần ăn",
+    "Giảm quá trình tổng hợp urê tại gan."
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pbylri",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Glutamin từ máu chuyển tới gan:",
+   "o": [
+    "Phân hủy thành NH3, tổng hợp muối NH4Cl và đào thải ra ngoài theo nước tiểu",
+    "Phân hủy thành NH3, tổng hợp urê và đào thải ra ngoài theo nước tiểu",
+    "Phân hủy thành urê, tổng hợp NH3 và đào thải ra ngoài theo nước tiểu",
+    "Phân hủy thành NH4Cl, tổng hợp NH3 và đào thải ra ngoài theo nước tiểu"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p27m6g",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất đóng vai trò đưa nhóm NH3 thứ hai vào chu trình urê:",
+   "o": [
+    "Fumarat",
+    "Oxaloacetat",
+    "L-malat",
+    "Aspartat"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207p5qy6c",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm chuyển hóa của phenylalanin:",
+   "o": [
+    "Taurin",
+    "Porphyrin",
+    "Melanin",
+    "Creatinin"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207pjdsl7",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất trung gian của phản ứng khử amin gián tiếp:",
+   "o": [
+    "Acid glutamic",
+    "α-ceto acid",
+    "α-imin acid",
+    "Acid uric"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pnt3ni",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chu trình Urê còn được gọi là:",
+   "o": [
+    "Chu trình Cori",
+    "Chu trình Krebs",
+    "Chu trình Calvin",
+    "Chu trình Ornithin"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207pyn7cw",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dạng vận chuyển NH3 tự do trong máu:",
+   "o": [
+    "Glutamat",
+    "Glutamin",
+    "Acid glutamic",
+    "Urê"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207pzfa16",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các sản phẩm trung gian trong chu trình Urê:",
+   "o": [
+    "Carbamyl phosphat, arigin, ornithin, L-malat",
+    "Oxaloacetat, L-malat, fumarat, aspartat",
+    "Arginosuccinat, citrullin, arginin, ornithin",
+    "Carbamyl phosphat, ornithin, fumarat, aspartat"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207ptnfzv",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Tăng amoniac máu kiểu 2 là do thiếu enzyme:",
+   "o": [
+    "Carbamyl phosphate synthetase",
+    "Agrinosuccinat synthetase",
+    "Agrinosuccinase",
+    "Ornithin carbamyl transferase"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207p67crm",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong bệnh phenylceton niệu do thiếu phenylalanin hydroxylase, biến đổi sinh hóa nào thường gặp?",
+   "o": [
+    "Giảm phenylalanin máu",
+    "Tăng phenylalanin máu",
+    "Tăng homogentisat niệu gây nước tiểu đen",
+    "Giảm phenylketon niệu"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207p42p32",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Alcapton niệu là bệnh do thiếu enzyme:",
+   "o": [
+    "Fumarylacetoacetase",
+    "Homogentisat 1,2-dioxygenase",
+    "Tyrosin aminotransferase",
+    "ρ- hydroxyphenylpyruvat dioxygenase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207pk0wpz",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Điều trị bệnh tiểu đường siro (Maple syrup urine disease) bằng chế độ ăn:",
+   "o": [
+    "Hạn chế phenylalanin",
+    "Tăng cường bổ sung tyrosin",
+    "Hạn chế leucine, isoleucine và valine trong chế độ ăn",
+    "Hạn chế tyrosin"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207p41x9r",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Tyrosinemia loại nào làm tăng nguy cơ gây ung thư gan:",
+   "o": [
+    "Tyrosinemia loại I",
+    "Tyrosinemia loại II",
+    "Tyrosinemia loại III",
+    "Tyrosinemia loại I và III"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207p97a2n",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin cần thiết gồm:",
+   "o": [
+    "Leucin, lysin, methionin",
+    "Alanin, cystein, glycin",
+    "Glutamin, acid aspartic, prolin",
+    "Tyrosin, asparagin, serin"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pspgd4",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin tạo ceton là acid amin có thể chuyển hóa thành:",
+   "o": [
+    "Pyruvat",
+    "Succinyl-CoA",
+    "Aceto acetat",
+    "Fumarat"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207puf1wi",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin tổng hợp được cả hai chất đường và ceton:",
+   "o": [
+    "Phenylalanin, tryptophan, tyrosin",
+    "Alanin, prolin, histidin",
+    "Threonin, valin, serin",
+    "Methionin, hydroxyprolin, glutamat"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207pr66ge",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Glycin tham gia quá trình sinh tổng hợp:",
+   "o": [
+    "Nicotiamid, acid formic, CO2, NH3",
+    "Melanin, acetoacetat, fumarat",
+    "T3, T4, catecholamin",
+    "Creatine, hem và purine; tham gia liên hợp acid mật"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207p7kd99",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các acid amin tham gia vào quá trình tổng hợp glutathion:",
+   "o": [
+    "Lysin, histindin, cystein",
+    "Glutamat, cystein, glycin",
+    "Serin, prolin, glutamat",
+    "Glycin, prolin, asparagin"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q7yzou",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dạng dự trữ phosphate năng lượng cao chủ yếu ở cơ xương là chất nào?",
+   "o": [
+    "Creatinin",
+    "Urê",
+    "Phosphocreatin",
+    "Acid uric"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qtzaes",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất nào thường được định lượng trong máu để hỗ trợ đánh giá mức lọc cầu thận?",
+   "o": [
+    "Creatinin",
+    "Phosphocreatin",
+    "Glycogen",
+    "Triglycerid"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qcdu5x",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Histamin là sản phẩm được tạo ra từ:",
+   "o": [
+    "Sự khử carboxyl của histidin",
+    "Sự khử amin của histidin",
+    "Sự chuyển amin của histidin",
+    "Sự amin hóa của histidin"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q93eei",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong các glucid sau, các chất thể hiện tính khử là:",
+   "o": [
+    "Glucose, fructose, tinh bột.",
+    "Glucose, fructose, lactose",
+    "Glucose, fructose, saccarose",
+    "Fructose, tinh bột, lactose"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q72hdq",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dãy chất nào sau đây là Polysaccarid tạp:",
+   "o": [
+    "Cellulose, tinh bột, heparin",
+    "Heparin, acid hyaluronic, cellulose",
+    "Condroitin sunfat, heparin, acid hyaluronic",
+    "Acid hyaluronic, glycogen, cellulose"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qn185h",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các nhóm chất sau đây, nhóm nào có cấu tạo phân nhánh:",
+   "o": [
+    "Amylopectin, Glycogen",
+    "Amylopectin, Cellulose",
+    "Cellulose, Amylose",
+    "Dextrin, Cellulose"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q98rin",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong các chất sau đây, chất nào tác dụng với Iod cho màu đỏ nâu:",
+   "o": [
+    "Cellulose.",
+    "Glycogen",
+    "Amylose",
+    "Amylodextrin"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q8t7eg",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nhóm chất nào là Mucopolysaccarid:",
+   "o": [
+    "Acid hyaluronic, Cellulose và Condroitin Sulfat.",
+    "Acid hyaluronic, Condroitin Sulfat và Heparin",
+    "Acid hyaluronic, Cellulose và Dextran.",
+    "Cellulose, Condroitin Sulfat và Heparin."
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q76u5f",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Công thức cấu tạo disaccharid gồm 2 gốc glucose nối α-1,4-glucosid là:",
+   "o": [
+    "Saccarose.",
+    "Lactose.",
+    "Maltose",
+    "Galactose"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qwy88h",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Disaccharid nào sau đây có tính khử?",
+   "o": [
+    "Saccharose",
+    "Lactose",
+    "Trehalose",
+    "Sucrose"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qc5kl5",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phản ứng Molish dùng để nhận định:",
+   "o": [
+    "Các chất có nhóm ceton.",
+    "Các chất là Glucid",
+    "Các chất có nhóm aldehyd",
+    "Các chất là Protid"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q0207w",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Glucose khi bị khử (+2H) sẽ cho chất gọi là:",
+   "o": [
+    "Ribitol",
+    "Sorbitol",
+    "Mannitol",
+    "Alcol etylic"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qyphms",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phản ứng Fehling dùng để nhận định chất nào có tính khử trong các chất sau:",
+   "o": [
+    "Saccarose",
+    "Lactose",
+    "Amylose",
+    "Amylopectin"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q9b29m",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các nhóm chất nào sau đây có cấu tạo mạch thẳng không phân nhánh:",
+   "o": [
+    "Amylose, Glycogen, Cellulose",
+    "Amylopectin, Glycogen, Cellulose",
+    "Amylose, Cellulose",
+    "Dextrin, Glycogen, Amylopectin"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qdpxh1",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong cấu tạo của Heparin có:",
+   "o": [
+    "H3PO4",
+    "H2SO4",
+    "Acid Gluconic",
+    "Acid Glyceric"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q6w03a",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Tập hợp các coenzym nào dưới đây tham gia vào quá trình khử Carboxyl oxy hóa:",
+   "o": [
+    "TPP, NAD, Pyridoxal",
+    "NAD, FAD, Biotin.",
+    "Acid Lipoic, Biotin, CoASH.",
+    "NAD, TPP, CoASH"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207q248bu",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chuyển hóa Fructose 6-P -> Fructose 1,6-diphosphat cần:",
+   "o": [
+    "NADP và Fructo 1-6 Di Phosphatase",
+    "ATP và Phosphofructokinase",
+    "H3PO4 và F 1-6 Di Phosphatase",
+    "ADP và Phosphofructokinase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qw7mx8",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong quá trình thoái hóa Glycogen thành Glucose, enzym nào sau đây tham gia cắt nhánh để giải phóng Glucose tự do:",
+   "o": [
+    "Phosphorylase.",
+    "Amylo 1-6 Glucosidase.",
+    "Amylo 1-4 -> 1-4 transGlucosidase",
+    "Amylo 1-4 -> 1-6 transGlucosidase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qfmhu3",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Quá trình tổng hợp Glycogen từ Glucose theo tuần tự sẽ là:",
+   "o": [
+    "Glucose -> G-1-P -> G-6-P -> Tổng hợp mạch thẳng -> Tổng hợp mạch nhánh.",
+    "Glucose -> G-1-P -> G-6-P -> Tổng hợp mạch nhánh -> Tổng hợp mạch thẳng.",
+    "Glucose -> G-6-P -> G-1-P -> Tổng hợp mạch thẳng -> Tổng hợp mạch nhánh",
+    "Glucose -> G-6-P -> G-1-P -> Tổng hợp mạch nhánh -> Tổng hợp mạch thẳng."
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qspcga",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chuỗi đường phân, ở giai đoạn phân cắt F 1-6 DiP thành PGA và PDA có sự tham gia của enzym:",
+   "o": [
+    "Aldolase 1, 5",
+    "2, 5",
+    "3",
+    "Aldolase (giai đoạn 4)"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qlcpe6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chuỗi đường phân, ở giai đoạn biến Glucose -> G-6-P có sự tham gia của enzym:",
+   "o": [
+    "Glucose kinase (giai đoạn 1)",
+    "2",
+    "3, 5",
+    "4, 5"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207quykp7",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chuỗi đường phân, ở giai đoạn G-6-P -> F-6-P có sự tham gia của enzym:",
+   "o": [
+    "1",
+    "Phosphogluco isomerase (giai đoạn 2)",
+    "3, 5",
+    "4, 5"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q1g5eh",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chuỗi đường phân, ở giai đoạn F-6-P -> F 1-6 DiP có sự tham gia của enzym:",
+   "o": [
+    "1, 5",
+    "2, 5",
+    "Phosphofructokinase (giai đoạn 3)",
+    "4"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207q45w0l",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chuỗi đường phân, ở giai đoạn biến đổi thuận nghịch PGA <-> PDA có sự tham gia của enzym:",
+   "o": [
+    "1, 2",
+    "3, 4",
+    "4",
+    "Triophosphat isomerase (giai đoạn 5)"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qh5sw6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Pentose Phosphat, Transcetolase là Enzym chuyển nhóm:",
+   "o": [
+    "3 đơn vị C từ Cetose đến Aldose.",
+    "2 đơn vị C từ Aldose đến Cetose C.",
+    "2 đơn vị C từ Cetose đến Aldose",
+    "3 đơn vị C từ Aldose đến Cetose."
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qunwi3",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Pentose Phosphat, Transaldolase là enzym chuyển nhóm:",
+   "o": [
+    "3 đơn vị C từ Cetose đến Aldose",
+    "2 đơn vị C từ Aldose đến Cetose",
+    "2 đơn vị C từ Cetose đến Aldose",
+    "3 đơn vị C từ Aldose đến Cetose"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q28ehz",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phản ứng tổng quát của chu trình Pentose Phosphat là:",
+   "o": [
+    "6G-6-P + 12 NADP+ + 6H2O -> 5G-6-P + 6CO2 + 12 NADPHH+",
+    "3 G-6-P + 3NADP+ + 3H2 -> G-6-P + P Glyceraldedyd + 3NADPHH+ + 3CO2",
+    "3 G-6-P + 3NAD+ + 3H2O -> 2 G-6-P + Glyceraldedyd + 3NADHH+ + CO2",
+    "6 G-6-P + 12NAD+ + 6H2O -> 5 G-6-P + 12NADHH+ + 6 CO2."
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qth2e3",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong quá trình tổng hợp Glucose từ Pyruvat, ở chuỗi phản ứng ngược đường phân, giai đoạn nào không thuận nghịch:",
+   "o": [
+    "1, 2",
+    "G-6-P -> G (1) và F 1-6 DiP -> F6P (3)",
+    "1, 4",
+    "2, 4"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q2n76y",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sự tổng hợp Glucose từ các acid amin qua trung gian của:",
+   "o": [
+    "Pyruvat, Phosphoglycerat, các sản phẩm trung gian của chu trình Krebs",
+    "Lactat, Glucose 6 Phosphat, Phosphoglycerat",
+    "Pyruvat, Fructose 1-6 Di Phosphat, Dihydroxyaceton",
+    "Pyruvat, Lactat, các sản phẩm trung gian của chu trình Krebs."
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qrcd1j",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Người nghiện rượu có khả năng uống được rượu nhiều vì:",
+   "o": [
+    "Hoạt tính enzym acetaldehydrogenase tăng",
+    "Hoạt tính enzym acetaldehydrogenase giảm",
+    "Hoạt tính enzym alcoldehydrogenase tăng",
+    "Hoạt tính enzym alcoldehydrogenase giảm"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qq14xs",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các nội tiết tố nào sau đây có vai trò điều hòa đường huyết:?",
+   "o": [
+    "Adrenalin, MSH, Prolactin.",
+    "Adrenalin, Glucagon, Insulin",
+    "ADH, Glucocorticoid, Adrenalin.",
+    "Vasopressin, Glucagon, ACTH."
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q3ad88",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các nội tiết tố nào sau đây có vai trò làm tăng đường huyết:",
+   "o": [
+    "Adrenalin, MSH, Prolactin.",
+    "Adrenalin, Glucagon, Insulin.",
+    "ADH, Glucocorticoid, Adrenalin",
+    "Adrenalin, Glucagon, ACTH"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qxdg8y",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nguyên nhân trực tiếp gây toan ceton ở bệnh nhân đái tháo đường thiếu insulin nặng là:",
+   "o": [
+    "Giảm tạo thể ceton ở gan",
+    "Tăng tạo và tích tụ các thể ceton trong máu",
+    "Tăng sử dụng glucose ở mô ngoại vi",
+    "Giảm phân giải acid béo ở mô mỡ"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qtsih9",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Pyruvat chuyển thành acetyl-CoA:",
+   "o": [
+    "Có sự tham gia của NAD+",
+    "Tiêu thụ CO2",
+    "Tạo H2O",
+    "Tạo ATP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qo005s",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm khử chủ yếu được tạo ra trong pha oxy hóa của con đường pentose phosphate là gì?",
+   "o": [
+    "ATP",
+    "FADH2",
+    "NADPH",
+    "GTP"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qlgh51",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme nào xúc tác bước oxy hóa đầu tiên của con đường pentose phosphate?",
+   "o": [
+    "Glucose-6-phosphat dehydrogenase",
+    "Phosphoglucomutase",
+    "Hexokinase",
+    "Pyruvat kinase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q43w3a",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Protein nào có vai trò tạo đoạn mồi ban đầu cho quá trình tổng hợp glycogen?",
+   "o": [
+    "Glycogen phosphorylase",
+    "Glycogenin",
+    "Glucose-6-phosphatase",
+    "Pyruvat carboxylase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q0l3ef",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cơ chất chính của quá trình tân tạo glucid là:",
+   "o": [
+    "Glycogen",
+    "Glycerol",
+    "Lactose",
+    "Galactose"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qa1ovu",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cơ quan nào là nơi chủ yếu diễn ra quá trình tân tạo glucose khi đói?",
+   "o": [
+    "Cơ xương",
+    "Gan",
+    "Mô mỡ",
+    "Hồng cầu"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q6ci01",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym đóng vai trò quan trọng trong điều hòa đường huyết sau khi ăn:",
+   "o": [
+    "Glucose-6-phosphatase",
+    "Glucose-6-phosphat dehydrogenase",
+    "Glucose kinase",
+    "Phosphoglucoisomerase"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qol4mf",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chu trình pentose chủ yếu tạo ra:",
+   "o": [
+    "NADPH",
+    "ATP",
+    "FADH",
+    "Pyruvat"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qoxywg",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các nội tiết tố nào sau đây có vai trò điều hòa đường huyết:",
+   "o": [
+    "Insulin, adrenalin, ACTH",
+    "Insulin, LTH, glucagon",
+    "Vasopressin, insulin, thyroxin",
+    "Vasopressin, ACTH, adrenalin"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qagv4l",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Glucocorticoid có tác dụng nào sau đây đối với chuyển hóa glucid?",
+   "o": [
+    "Tăng thu nhận và sử dụng glucose ở mô ngoại vi",
+    "Giảm tân tạo glucose ở gan",
+    "Tăng tân tạo glucose ở gan và giảm sử dụng glucose ở mô ngoại vi",
+    "Làm giảm đường huyết"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qyf2b2",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Ở người, con đường acid uronic có đặc điểm nào liên quan đến vitamin C?",
+   "o": [
+    "Tổng hợp vitamin C hiệu quả từ glucose",
+    "Không tổng hợp được vitamin C do thiếu enzyme L-gulonolacton oxidase",
+    "Tổng hợp vitamin C trực tiếp từ pyruvat",
+    "Tạo vitamin C chủ yếu tại hồng cầu"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q21w11",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong pentose niệu vô căn do thiếu L-xylulose reductase, chất nào tăng tích tụ và được thải qua nước tiểu?",
+   "o": [
+    "L-xylulose",
+    "D-xylulose",
+    "Acid gulonic",
+    "Acid glucuronic"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qnea4t",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm nào có thể được tổng hợp từ các đường amin hoạt hóa của con đường hexosamine?",
+   "o": [
+    "Glycoprotein",
+    "Triglycerid",
+    "Cholesterol",
+    "Acetyl-CoA"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q6z2ij",
+   "s": "mx16zchvz5w60",
+   "sh": false,
+   "q": "Glycogen synthase:",
+   "o": [
+    "Dạng a không bị phosphoryl hóa, dạng b được phosphoryl hóa",
+    "Dạng a được phosphoryl hóa, dạng b không bị phosphoryl hóa",
+    "Cả 2 dạng a và b đều được phosphoryl hóa",
+    "Cả 2 dạng a và b đều không bị phosphoryl hóa"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q113wt",
+   "s": "mx16zchvz5w60",
+   "sh": false,
+   "q": "Trong chuyển hóa fructose:",
+   "o": [
+    "Không sử dụng được trong tạo năng lượng cho tế bào",
+    "Enzyme đặc hiệu là fructokinase",
+    "Hexokinase có ái lực cao với cả glucose và fructose",
+    "Phần lớn chuyển hóa theo con đường fructose-6-phosphat"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q0lock",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nhịn đói 4-5 giờ sẽ xảy ra hiện tượng:",
+   "o": [
+    "Giảm cAMP và tăng tổng hợp glycogen ở gan",
+    "Tăng cAMP và tăng li giải glycogen ở gan",
+    "Tăng Ca2+ ở cơ và giảm li giải glycogen",
+    "Giảm Ca2+ ở cơ và giảm li giải glycogen"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q1nqq6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme tạo ATP trong quá trình đường phân:",
+   "o": [
+    "Phosphoglycerat kinase",
+    "PGA dehydrogenase",
+    "Phosphotriose isomerase",
+    "Glucosekinase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qfpjt5",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Đặc điểm động học điển hình của hexokinase so với glucokinase là gì?",
+   "o": [
+    "Km đối với glucose thấp hơn",
+    "Km đối với glucose cao hơn",
+    "Chỉ hiện diện ở tế bào gan",
+    "Không sử dụng ATP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qy2foh",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme xúc tác phản ứng tạo oxaloacetat từ pyruvat:",
+   "o": [
+    "Pyruvat carboxylase",
+    "Decarboxylase",
+    "Alcol dehydrogenase",
+    "Pyruvat kinase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q30rm5",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cơ không có khả năng cung cấp glucose cho máu trong chu trình Cori do thiếu enzym:",
+   "o": [
+    "Glucose-6-phosphatase",
+    "Glucokinase",
+    "Galactokinase",
+    "Glucose-6-phosphat dehydrogenase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qzmxdv",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Lactase thủy phân lactose thành:",
+   "o": [
+    "2 phân tử glucose",
+    "2 phân tử fructose",
+    "Glucose và fructose",
+    "Glucose và galactose"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207q5zt10",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong quá trình hấp thu monosaccharide ở ruột non, glucose và galactose được vận chuyển từ lòng ruột vào tế bào biểu mô ruột chủ yếu nhờ:",
+   "o": [
+    "Khuếch tán đơn thuần",
+    "Đồng vận chuyển với Na+ qua SGLT1",
+    "Vận chuyển qua GLUT2 ở màng đỉnh",
+    "Bơm Na+/K+-ATPase trực tiếp vận chuyển glucose"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q3io1r",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dạng glucid dự trữ ở động vật là:",
+   "o": [
+    "Glucose",
+    "Tinh bột",
+    "Lactose",
+    "Glycogen"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207q2c7fg",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các enzyme chính tham gia vào quá trình phân giải glycogen thành glucose-1-phosphat (G1P):",
+   "o": [
+    "Phosphorylase, oligotransferase, amylo-1,6-glucosidase",
+    "Phosphoglucomutase, oligotransferase, amylo-1,6-glucosidase",
+    "Glucokinase, oligotransferase, amylo-1,6-glucosidase",
+    "Phosphoglucoisomerase, phosphorylase, oligotransferase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q1tdug",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Số ATP tạo thành từ một phân tử glucose tự do ở tế bào theo con đường HDP hiếu khí:",
+   "o": [
+    "2",
+    "38",
+    "39",
+    "4"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q7v8w5",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Giả sử một tế bào sử dụng 8 mol glucose tự do để tạo năng lượng trong tình trạng yếm khí. Số mol ATP tạo thành là:",
+   "o": [
+    "14",
+    "16",
+    "20",
+    "24"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qlivy0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Giả sử một tế bào sử dụng 8 mol glucose từ glycogen để tạo năng lượng trong tình trạng yếm khí. Số mol ATP tạo thành là:",
+   "o": [
+    "14",
+    "16",
+    "20",
+    "24"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qxd0z8",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất được sản xuất ở tế bào cơ trong điều kiện yếm khí:",
+   "o": [
+    "Lactat",
+    "Acetyl CoA",
+    "Pyruvat",
+    "Malat"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q4e9a3",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sự phosphoryl hóa cơ chất đầu tiên trong quá trình đường phân có đặc điểm:",
+   "o": [
+    "Tạo sản phẩm 3-phosphoglycerat",
+    "Tạo ADP từ AMP",
+    "Không đảo ngược được",
+    "Xúc tác bởi phosphofructokinase"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207q5iuvz",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong lipid có thể chứa các vitamin sau:",
+   "o": [
+    "Vitamin C, Vitamin A",
+    "Vitamin B1, B2",
+    "Vitamin PP, B6, B12",
+    "Vitamin A, D, E, K"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qgspe6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Lipid là nhóm hợp chất:",
+   "o": [
+    "Tự nhiên, đồng chất",
+    "Tan hoặc ít tan trong nước",
+    "Tan trong dung môi phân cực",
+    "Tan trong dung môi hữu cơ"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qxud7l",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid béo bão hòa có công thức chung là:",
+   "o": [
+    "CnH2n + 1COOH",
+    "CnH2n - 1 COOH",
+    "CnH2n - 3COOH",
+    "CnH2n +1OH"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qslg33",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Lipid thuần có cấu tạo từ:",
+   "o": [
+    "Chủ yếu là acid béo",
+    "Este của acid béo và alcol",
+    "Acid béo, alcol, acid phosphoric",
+    "Glycerol, acid béo, cholin"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qgtw06",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Những chất sau đây là lipid thuần:",
+   "o": [
+    "Phospholipid, glycolipid, lipoprotein",
+    "Triglycerid, sphingophospholipid, acid mật",
+    "Acid cholic, acid desoxy cholic, acid lithocholic",
+    "Glycerid, cerid, sterid"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qy0vk4",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Những chất sau đây là lipid tạp:",
+   "o": [
+    "Cerebrosid, triglycerid, sterid",
+    "Cerebrosid, glycolipid, sphingolipid",
+    "Glycerid, sterid, glycolipid",
+    "Sterid, cerid, sphingolipid"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qu1tdi",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Este của acid béo với sterol gọi là:",
+   "o": [
+    "Glycerid",
+    "Cerid",
+    "Sterid",
+    "Cholesterol"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qo0so0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất nào là tiền chất của Vitamin D3:",
+   "o": [
+    "Cholesterol",
+    "Acid mật",
+    "Triglycerid",
+    "7 Dehydrocholesterol"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qhz3tx",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất nào là lipid thuần:",
+   "o": [
+    "Phosphoglycerid",
+    "Sphingolipid",
+    "Lipoprotein",
+    "Sterid"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qa0dl0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất nào là lipid tạp:",
+   "o": [
+    "Triglycerid",
+    "Diglycerid",
+    "Sterid",
+    "Glycolipid"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207q1y4ur",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Ester của acid béo cao phân tử và rượu đơn chức cao phân tử là:",
+   "o": [
+    "Sterol",
+    "Cerid",
+    "Sterid",
+    "Muối mật"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qlxg6x",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Lipoprotein: 1. Cấu tạo gồm lipid và protein; 2. Không tan trong nước; 3. Tan trong nước; 4. Vận chuyển lipid trong máu; 5. Lipid thuần. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 4",
+    "1, 3, 5"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qai30d",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Quá trình tiêu hóa lipid nhờ: 1. Sự nhũ tương của dịch mật, tụy; 2. Sự thủy phân của enzym amylase; 3. Sự thủy phân của enzym lipase; 4. Sự thủy phân của enzym peptidase; 5. Sự thủy phân của enzym phospholipase. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qdse1d",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất tham gia vận chuyển acid béo qua màng ty thể (Acyl-carnitin) là:",
+   "o": [
+    "Acyl CoA",
+    "Acid béo",
+    "Acyl carnitin",
+    "Acetyl CoA"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qrs6b0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Để tổng hợp acid béo palmitic (16 C) cần có sự tham gia của:",
+   "o": [
+    "6 NADPHH+",
+    "10 NADPHH+",
+    "12 NADPHH+",
+    "14 NADPHH+"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207q2iwof",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chọn tập hợp đúng theo thứ tự các phản ứng của quá trình β oxy hóa acid béo bão hòa sau: 1. Khử hydro lần 1; 2. Khử hydro lần 2; 3. Kết hợp nước; 4. Phân cắt",
+   "o": [
+    "1; 2; 3; 4",
+    "2; 1; 3; 4",
+    "1; 3; 2; 4",
+    "1; 4; 3; 2"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207q4ul1a",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các enzyme nào sau có vai trò thuỷ phân lipid:",
+   "o": [
+    "Peptidase.",
+    "Amylase, protease",
+    "Lipase, Phospholipase, Cholesterolesterase",
+    "SGOT, SGPT"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qn4q5c",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme LCAT (lecithin-cholesterol acyltransferase) có vai trò:",
+   "o": [
+    "Ester hóa cholesterol tự do trên HDL trong huyết tương",
+    "Thủy phân cholesterol ester trong HDL",
+    "Tổng hợp phospholipid",
+    "Tổng hợp cholesterol"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q32634",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Ethanolamin là chất thuộc loại:",
+   "o": [
+    "Sterid",
+    "Sterol",
+    "Aminoalcol",
+    "Acid Amin"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qhgrsq",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất có công thức C18:2;9,12 có tên:",
+   "o": [
+    "Acid linoleic",
+    "Acid linolenic",
+    "Acid arachidonic",
+    "Acid oleic"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qwjjzm",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất có công thức C18:3; 9,12, 15 có tên:",
+   "o": [
+    "Acid linoleic",
+    "Acid linolenic",
+    "Acid arachidonic",
+    "Acid oleic"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q73ud0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất có công thức C20:4; 5, 8, 11, 14 có tên:",
+   "o": [
+    "Acid linoleic",
+    "Acid linolenic",
+    "Acid arachidonic",
+    "Acid oleic"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qy4hb7",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid linoleic thuộc công thức cấu tạo sau:",
+   "o": [
+    "CnH2n + 1COOH",
+    "CnH2n - 1COOH",
+    "CnH2n - 3COOH",
+    "CnH2n - 5COOH"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qjy4n3",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid linolenic thuộc công thức cấu tạo sau:",
+   "o": [
+    "CnH2n + 1COOH",
+    "CnH2n - 1COOH",
+    "CnH2n - 3COOH",
+    "CnH2n - 5COOH"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207q45r82",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các chất Cholesterol, 7 Dehydro Cholesterol, Ergosterol thuộc loại:",
+   "o": [
+    "Glycerid",
+    "Cerid",
+    "Sterol",
+    "Sterid"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qh5f5p",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid mật thuộc loại nào:",
+   "o": [
+    "Sterol",
+    "Sterid",
+    "Dẫn xuất nhân Steroid",
+    "Glycolipid"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qf4z38",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cholesterol esterase thuỷ phân:",
+   "o": [
+    "Sterid",
+    "Cholesterolester",
+    "Lipoprotein",
+    "Cerid"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qrddxn",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym phospholipase thuỷ phân:",
+   "o": [
+    "Sterid",
+    "Cholesterid",
+    "Phospholipid",
+    "Protid"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qixfhl",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất cephalin còn có tên là:",
+   "o": [
+    "Ethanolamine",
+    "Cholin",
+    "Inositol",
+    "Phosphatidyl ethanolamine"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207q5r6o3",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất nào sau thuộc loại aminoalcol tham gia cấu tạo phospholipid:",
+   "o": [
+    "Cholin, ethanolamine, serin",
+    "Pyridoxine",
+    "Acid cholic, Linoleic",
+    "Steric"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207qaoe48",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Vitamin tan trong lipid là:",
+   "o": [
+    "Vitamin B1, B6, B12",
+    "Biotin, Niacin",
+    "Cholecalciferol, Tocoferol, Retinol",
+    "Vitamin C, B12, Acid folic"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qspu8t",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme thủy phân lipid:",
+   "o": [
+    "Peptidase, protease",
+    "Lipase, phospholipase, cholesterol esterase",
+    "Glycerol kinase, lipase",
+    "Lipase, amylase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qb921q",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Thể ceton được tạo thành từ sự thoái hóa tiếp tục của acetyl CoA gồm:",
+   "o": [
+    "Glycerol, phospholipid, acid béo",
+    "Acetoacetat, β – hydroxybutyrate, aceton",
+    "Malat, lactat, malonyl CoA",
+    "Acid mevalonic, cholesterol, glycolipid"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q77t8a",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm cuối cùng của sự β-oxy hóa acid béo bão hòa có số carbon lẻ:",
+   "o": [
+    "Acetyl CoA",
+    "Malonyl CoA",
+    "Propionyl CoA",
+    "Acyl CoA"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207q58h2r",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm cuối cùng của sự β-oxy hóa acid béo bão hòa có số carbon chẵn:",
+   "o": [
+    "Acetyl CoA",
+    "Malonyl CoA",
+    "Propionyl CoA",
+    "Acyl CoA"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q44uf1",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Để tham gia vào quá trình β-oxy hóa, acid béo được hoạt hóa thành:",
+   "o": [
+    "Acetyl CoA",
+    "Acyl CoA",
+    "Succinyl CoA",
+    "Malonyl CoA"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qkcovg",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme nào trực tiếp xúc tác hoạt hóa acid béo thành acyl-CoA?",
+   "o": [
+    "Carnitin acyltransferase I",
+    "Acyl-CoA synthetase",
+    "Acyl-CoA dehydrogenase",
+    "Citrate synthase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207q2i4se",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Kết quả của quá trình β-oxy hóa acid béo bão hòa có số carbon chẵn:",
+   "o": [
+    "Tạo acetyl CoA và acyl CoA ngắn đi 1C.",
+    "Tạo acetyl CoA và acyl CoA ngắn đi 2C. Acyl CoA tiếp tục oxy hóa đến khi toàn bộ acid béo biến thành acetyl CoA",
+    "Tạo acetyl CoA và acyl CoA ngắn đi 3C.",
+    "Tạo acetyl CoA và acyl CoA ngắn đi 4C."
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qak0rm",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm cuối cùng của sự β-oxy hóa acid béo bão hòa có số carbon lẻ:?",
+   "o": [
+    "Acetyl CoA",
+    "Malonyl CoA",
+    "Propionyl CoA",
+    "Acyl CoA"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qgpcai",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Số ATP tạo thành khi thoái hóa hoàn toàn acid lignoceric 24C:",
+   "o": [
+    "129",
+    "146",
+    "163",
+    "197"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qdguej",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Số ATP tạo thành khi thoái hóa hoàn toàn acid arachidic 20C:",
+   "o": [
+    "129",
+    "146",
+    "163",
+    "165"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qcf7aa",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acetyl-CoA đi vào chu trình acid citric thông qua phản ứng ngưng tụ với chất nào?",
+   "o": [
+    "Pyruvat",
+    "Oxaloacetat",
+    "Lactat",
+    "Succinat"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207ql5ccc",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phức hợp fatty acid synthase ở động vật sử dụng protein/miền chức năng nào để mang các nhóm acyl trung gian trong quá trình tổng hợp acid béo?",
+   "o": [
+    "Albumin",
+    "Carnitine",
+    "Acyl carrier protein (ACP)",
+    "Lipoprotein lipase"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207q7bk42",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nguyên liệu ban đầu để tổng hợp acid béo bão hòa ở bào tương là:",
+   "o": [
+    "Acetoacetyl ACP",
+    "Acetyl ACP",
+    "Malonyl CoA",
+    "Acetyl CoA"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207qpll00",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sinh tổng hợp acid béo chưa bão hòa có nhiều liên kết đôi thì liên kết đôi đầu tiên luôn được hình thành giữa:",
+   "o": [
+    "C7 và C8",
+    "C9 và C10",
+    "C10 và C11",
+    "C5 và C6"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qs0zqv",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym xúc tác cho quá trình tạo triglycerid từ 1,2 diglycerid:",
+   "o": [
+    "Phosphatase",
+    "Acyl transferase",
+    "Thiolase",
+    "Thiokinase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207qvq019",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong quá trình sinh tổng hợp triglycerid, acid béo cần được hoạt hóa thành dạng nào trước khi tham gia phản ứng ester hóa?",
+   "o": [
+    "Acyl-CoA",
+    "Acetyl-CoA",
+    "Malonyl-CoA",
+    "Succinyl-CoA"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207q2zgaq",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Glycerol kinase có vai trò chủ yếu nào sau đây trong quá trình chuyển hóa lipid?",
+   "o": [
+    "Xúc tác quá trình thủy phân triglycerid thành glycerol và acid béo.",
+    "Xúc tác phản ứng chuyển glycerol-3-phosphat thành dihydroxyacetone phosphat.",
+    "Xúc tác phản ứng phosphoryl hóa glycerol thành glycerol-3-phosphat",
+    "Xúc tác phản ứng tổng hợp triglycerid trực tiếp từ glycerol và acid béo."
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207ql8nou",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cholesterol được tổng hợp chủ yếu ở:",
+   "o": [
+    "Gan và máu",
+    "Thận và ruột",
+    "Gan và ruột",
+    "Gan và thận"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207qfckqf",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trình tự quá trình tổng hợp cholesterol:",
+   "o": [
+    "Acetyl CoA - acid mevalonic – squalen – lanosterol – cholesterol",
+    "Acetyl CoA - acid mevalonic – lanosterol – squalen - cholesterol",
+    "Acetyl CoA – squalen - acid mevalonic – lanosterol - cholesterol",
+    "Acetyl CoA – squalen - lanosterol - acid mevalonic - cholesterol"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r9vxna",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Vai trò của enzym LCAT (Lecithin Cholesterol Acyl transferase):",
+   "o": [
+    "Xúc tác quá trình tổng hợp cholesterol ester tại gan",
+    "Xúc tác quá trình tổng hợp cholesterol ester tại huyết tương",
+    "Xúc tác quá trình tổng hợp cholesterol",
+    "Xúc tác quá trình tổng hợp phospholipid"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rqy1nu",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Vai trò của enzym ACAT (Acyl CoA Cholesterol Acyl transferase):",
+   "o": [
+    "Xúc tác quá trình tổng hợp cholesterol ester tại gan",
+    "Xúc tác quá trình tổng hợp cholesterol ester tại huyết tương",
+    "Xúc tác quá trình tổng hợp cholesterol",
+    "Xúc tác quá trình tổng hợp phospholipid"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rx1rwf",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cholesterol vận chuyển trong máu đến các tổ chức dưới dạng:",
+   "o": [
+    "Lipoprotein",
+    "Phospholipid",
+    "Glycolipid",
+    "Triglycerid"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rmb7q0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nguồn dự trữ cholesterol của cơ thể là:",
+   "o": [
+    "Cholesterol",
+    "Cholesterol ester",
+    "Triglycerid",
+    "Phospholipid"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207re065a",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid mật nguyên phát được tạo thành ở:",
+   "o": [
+    "Mô mỡ",
+    "Thận",
+    "Ruột",
+    "Gan"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rjs3s1",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid mật thứ phát gồm:",
+   "o": [
+    "Acid cholic, acid chenodeoxycholic",
+    "Acid deoxycholic, acid lithocholic",
+    "Acid cholic, acid taurochenodeoxycholic",
+    "Acid taurochenodeoxycholi, acid glycochenodeoxycholic"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rdoh6b",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid mật nguyên phát gồm:",
+   "o": [
+    "Acid cholic, acid chenodeoxycholic",
+    "Acid deoxycholic, acid lithocholic",
+    "Acid taurocholic, acid deoxycholic",
+    "Acid taurochenodeoxycholi, acid lithocholic"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r2yf5w",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất chống ứ đọng cholesterol ở thành mạch, hạn chế xơ vữa động mạch:",
+   "o": [
+    "Chylomicron",
+    "VLDL",
+    "HDL",
+    "LDL"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rv07qx",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Hai lipoprotein có thành phần triglycerid cao là:",
+   "o": [
+    "Chylomicron và LDL",
+    "Chylomicron và VLDL",
+    "Chylomicron và HDL",
+    "LDL và HDL"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r1jq4b",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Triglycerid có nhiều trong:",
+   "o": [
+    "Chylomicron",
+    "VLDL",
+    "LDL",
+    "HDL"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rd5bcm",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid mật thứ phát được tạo thành ở:",
+   "o": [
+    "Mô mỡ",
+    "Thận",
+    "Ruột",
+    "Gan"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207ro5u8q",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Triglycerid được vận chuyển từ gan đến các mô nhờ:",
+   "o": [
+    "Chylomicron",
+    "VLDL (tiền lipoprotein )",
+    "HDL ( lipoprotein )",
+    "LDL ( lipoprotein )"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r3pktn",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các chất nào là các thể Cetonic:",
+   "o": [
+    "Glycerid, cerid, steroid",
+    "Phospholipid, glycolipid",
+    "Lactat, Acetyl CoA",
+    "Acetone, acetoacetic acid, β hydroxy butyric acid"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rtassc",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Những Coenzym nào sau tham gia vào tổng hợp acid béo:",
+   "o": [
+    "NAD+, NADHH+",
+    "FAD, FADH2",
+    "NADP+, NADPHH+",
+    "FMN, FMNH2"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rmvwnj",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nhóm phân cực nào thường gặp ở đầu ưa nước của phosphatidylcholine?",
+   "o": [
+    "Cholesterol",
+    "Choline",
+    "Triacylglycerol",
+    "Acid palmitic"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207ryrq4l",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Hormon nào có vai trò điều hoà tổng hợp lipid:",
+   "o": [
+    "Insulin",
+    "ACTH.",
+    "Adrenalin.",
+    "Glucagon."
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207ren1p1",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid arachidonic là acid béo không no có 4 liên kết đôi. Công thức tổng quát nào sau đây phù hợp với acid béo này?",
+   "o": [
+    "CnH2n + 1COOH",
+    "CnH2n - 1COOH",
+    "CnH2n - 5COOH",
+    "CnH2n - 7COOH"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rvgvn5",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Hormon Glucagon có tác dụng:",
+   "o": [
+    "Hạ đường máu",
+    "Tăng đường máu",
+    "Tăng tổng hợp lipid",
+    "Giảm thoái hóa lipid"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r9auya",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cấu tạo DNA gồm:",
+   "o": [
+    "Adenin, Guanin, Thymin, Cytosin, đường β-D-deoxyribose, H3PO4",
+    "Adenin, Guanin, Thymin, đường β-D-ribose, H3PO4",
+    "Adenin, Guanin, Uracil, đường β-D-ribose, H3PO4",
+    "Adenin, Guanin, Uracil, đường β-D-deoxyribose, H3PO4"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rhbryh",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nucleotidase là enzyme:",
+   "o": [
+    "Thủy phân nucleosid thành pentose và Base nitơ",
+    "Thủy phân acid nucleic thành mononucleotide",
+    "Thủy phân mononucleotide thành nucleosid và H3PO4",
+    "Thủy phân nucleprotein thành protein thuần và acid nucleic"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207regsq6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong DNA, liên kết được hình thành giữa Base nitơ với đường deoxyribose là liên kết:",
+   "o": [
+    "Phosphodiester",
+    "Phosphoester",
+    "Glycosid",
+    "Hydro"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207retans",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "ATP cung cấp trực tiếp nhóm phosphate trong loại phản ứng nào?",
+   "o": [
+    "Phosphoryl hóa",
+    "Hydro hóa",
+    "Khử carboxyl",
+    "Thủy phân liên kết peptid"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rlw7ek",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Hai dạng hỗ biến cấu tạo thường gặp của các base nitơ có nhóm carbonyl là gì?",
+   "o": [
+    "Lactam và lactim",
+    "Cis và trans",
+    "D và L",
+    "α và β"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rfugx6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong quá trình tự nhân đôi ở prokaryote, enzyme topoisomerase có nhiệm vụ:",
+   "o": [
+    "Làm ổn định các sợi đơn DNA",
+    "Tháo xoắn phân tử DNA",
+    "Tiếp tục nối dài chuỗi polypeptide",
+    "Tổng hợp mồi ARN"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rgmb3e",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm thoái hóa chủ yếu của quá trình dị hóa purin có nguồn gốc từ thức ăn hoặc từ thoái hóa a.nucleic ở người là:",
+   "o": [
+    "Acid Uric",
+    "Allantoin",
+    "Allantoat",
+    "Ure"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rktr44",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cơ chế sửa sai DNA trong quá trình tự nhân đôi được đảm bảo thông qua vai trò của enzyme:",
+   "o": [
+    "Helicase",
+    "Topoisomerase",
+    "DNA gyrase",
+    "DNA polymerase"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rv5ab5",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Base nitơ purin gồm 6-aminopurin có tên gọi là:",
+   "o": [
+    "Adenin",
+    "Guanin",
+    "Xanthin",
+    "Hypoxanthin"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r63qdi",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dẫn xuất guanin (GDP, GTP) có vai trò:",
+   "o": [
+    "Tham gia tổng hợp protein",
+    "Tham gia chuyển hóa glucid",
+    "Tham gia tổng hợp phospholipid",
+    "Chất thông tin thứ hai, tham gia tổng hợp 1 số hormon"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r1uy3z",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dẫn xuất cytosin (CDP, CTP) có vai trò:",
+   "o": [
+    "Tham gia tổng hợp protein",
+    "Tham gia chuyển hóa glucid",
+    "Tham gia tổng hợp phospholipid",
+    "Chất thông tin thứ hai, tham gia tổng hợp 1 số hormon"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rkmosl",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Dạng enol và ceton của 2-amino-6-oxypurin là:",
+   "o": [
+    "Adenin",
+    "Guanin",
+    "Xanthin",
+    "Thymin"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r5xc6b",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Hoạt tính exonuclease 5’->3’ đặc trưng của DNA polymerase I ở vi khuẩn có vai trò quan trọng trong:",
+   "o": [
+    "Tổng hợp đoạn mồi RNA",
+    "Loại bỏ đoạn mồi RNA trong quá trình sao chép DNA",
+    "Nối các đoạn Okazaki bằng liên kết phosphodiester",
+    "Tháo xoắn DNA tại chạc sao chép"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rmpd31",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cho các thông tin sau: (1) Cắt liên kết hidro; (2) Tạo bong bóng sao chép; (3) Tháo xoắn DNA; (4) Lắp nucleotide; (5) Gắn mồi. Chọn thứ tự đúng:",
+   "o": [
+    "2-1-4-3-5",
+    "1-2-5-4-3",
+    "2-1-4-5-3",
+    "3-1-2-5-4"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rssppp",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Quá trình phiên mã ở vi khuẩn E.coli xảy ra trong:",
+   "o": [
+    "Ribosome",
+    "Tế bào chất",
+    "Nhân tế bào",
+    "Ti thể."
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rprqys",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme nào tổng hợp đoạn mồi RNA trong quá trình nhân đôi DNA?",
+   "o": [
+    "DNA ligase",
+    "Primase",
+    "Helicase",
+    "Topoisomerase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rgm0vx",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Vai trò của spliceosome là:",
+   "o": [
+    "Xử lý pre – tRNA thành tRNA",
+    "Cắt nối mRNA tế bào nhân thật tạo mRNA trưởng thành",
+    "Xử lý pre – rRNA thành rRNA",
+    "Điều chỉnh hoạt tính của snRNP"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rd7amt",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cấu trúc mũ 5’ (5’ cap) của mRNA ở sinh vật nhân thực có đặc điểm nào sau đây?",
+   "o": [
+    "Được cấu tạo chủ yếu từ chuỗi poly(A)",
+    "Chỉ xuất hiện sau khi mRNA đi vào tế bào chất",
+    "Chứa 7-methylguanosine liên kết với đầu 5’ của mRNA",
+    "Là vị trí gắn trực tiếp của aminoacyl-tRNA"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207r8u2gs",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Thoái hóa pyrimidin chủ yếu xảy ra ở:",
+   "o": [
+    "Thận",
+    "Gan",
+    "Ruột",
+    "Máu"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r3220u",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Thứ tự các enzyme tham gia quá trình sao chép DNA:",
+   "o": [
+    "Topoisomerase II – helicase – SSB protein – DNA polymerase – ligase",
+    "Helicase – topoisomerase II – DNA polymerase – SSB protein - ligase",
+    "SSB protein – helicase -topoisomerase II – ligase – DNA polymerase",
+    "Topoisomerase II – SSB protein – helicase – DNA polymerase - ligase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r7lopd",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Vai trò chủ yếu của đuôi poly(A) ở đầu 3′ của mRNA nhân thực là gì?",
+   "o": [
+    "Xúc tác nối exon",
+    "Tăng độ ổn định của mRNA",
+    "Tháo xoắn DNA",
+    "Loại bỏ intron trực tiếp"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rab6lv",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Acid amin nào chỉ có một codon:",
+   "o": [
+    "Methionin và tryptophan",
+    "Leucin và alanin",
+    "Leucin và methionin",
+    "Alanin và tryptophan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rv10zp",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong cơ chế kết thúc phiên mã phụ thuộc Rho ở vi khuẩn, protein Rho nhận biết và gắn vào:",
+   "o": [
+    "Hộp TATA trên DNA",
+    "Đoạn poly(A) của mRNA",
+    "Vị trí rut trên RNA mới được tổng hợp",
+    "Anticodon của tRNA"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207r34rqq",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong quá trình tổng hợp nucleotid purin từ chất trung gian Inosinat (IMP) thì Adenylat (AMP) nhận nhóm amin từ:",
+   "o": [
+    "Acid aspartic",
+    "Acid glutamic",
+    "Alanin",
+    "Arginin"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207ryc03u",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Quá trình chuyển Inosinat (IMP) thành Adenylat (AMP) cần:",
+   "o": [
+    "ATP",
+    "GTP",
+    "TTP",
+    "CTP"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r91saq",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong quá trình sao chép DNA ở E. coli, DNA polymerase I có vai trò đặc trưng nào?",
+   "o": [
+    "Tháo xoắn DNA tại chạc sao chép",
+    "Loại bỏ đoạn mồi RNA và điền DNA thay thế",
+    "Gắn các đoạn Okazaki bằng liên kết phosphodiester cuối cùng",
+    "Tổng hợp mRNA từ promoter"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r0nvgs",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong phân tử acid nucleic phân tử carbon nào của đường desoxyribose gắn với phosphate, với nhóm hydroxyl (OH) và với base nitrogen:",
+   "o": [
+    "C1’ với base nitrogen, C3’ với OH, C5’ với phosphate",
+    "C3’ với base nitrogen, C1’ với OH, C5’ với phosphate",
+    "C5’ với base nitrogen, C3’ với OH, C1’ với phosphate",
+    "C2’ với base nitrogen, C3’ với OH, C5’ với phosphate"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rgiitr",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phương trình phản ứng sao chép:",
+   "o": [
+    "d(NDP)n + dNTP -> d(NDP)n+1 + PPi",
+    "d(NMP)n + dNTP -> d(NMP)n+1 + PPi",
+    "d(NMP)n + dNDP -> d(NMP)n+1 + Pi",
+    "d(NMP)n + dNDP -> d(NMP)n+1 + PPi"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rwj9eu",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme primase có chức năng chủ yếu nào trong quá trình sao chép DNA?",
+   "o": [
+    "Nối các đoạn Okazaki",
+    "Tháo xoắn DNA",
+    "Tổng hợp đoạn mồi RNA để DNA polymerase bắt đầu tổng hợp DNA",
+    "Loại bỏ đoạn mồi RNA"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207r126ka",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Lõi xúc tác của RNA polymerase là:",
+   "o": [
+    "ααβ’β",
+    "ααββ’",
+    "α’αβ’β",
+    "αα’β’β"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r7q70l",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Coenzyme nào có thể nhận electron trong phản ứng do dehydrogenase xúc tác?",
+   "o": [
+    "Coenzyme A",
+    "NAD⁺",
+    "Biotin",
+    "Pyridoxal phosphate"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rpecda",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym phân cắt là:",
+   "o": [
+    "Dehydrogenase",
+    "Glycosyl transferase",
+    "Lactat dehydrogenase",
+    "Aldolase"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207r67pm0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Coenzym của oxydoreductase vận chuyển hydro là:",
+   "o": [
+    "Vitamin B các loại",
+    "Vitamin PP và B",
+    "Vitamin B6",
+    "Vitamin B1"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r9iem6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phản ứng NH2 – CO – NH2 + H2O -> CO2 + 2NH3 được xúc tác bởi enzym:",
+   "o": [
+    "Vận chuyển",
+    "Thủy phân",
+    "Phân tách",
+    "Đồng phân hóa"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rwtq3z",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nhóm chức hoạt động của coenzym vận chuyển nhóm amin loại amino transferase:",
+   "o": [
+    "Nhóm – OH",
+    "Nhóm – CHO",
+    "Nhóm – CH2O-PO3",
+    "Nhóm – CH3"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r9lwng",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong phản ứng enzym, Coenzyme được sử dụng với chức năng:",
+   "o": [
+    "Quyết định tính đặc hiệu của Apoenzym",
+    "Làm tăng số trung tâm hoạt động của Apoenzym",
+    "Hoạt hóa cơ chất",
+    "Trực tiếp vận chuyển điện tử, hydro và các nhóm hóa học trong các phản ứng"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rg4ud0",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Coenzym đầu tiên tham gia oxy hóa acid pyruvic trong chuỗi hô hấp tế bào là:",
+   "o": [
+    "NAD",
+    "FAD",
+    "NADP",
+    "LTPP"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rufjaq",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Vai trò của Phosphofructokinase – I là:",
+   "o": [
+    "Xúc tác 1 phản ứng thuận nghịch trong tế bào",
+    "Xúc tác phản ứng chuyển nhóm P từ ATP tới F6P để tạo F1, 6DP",
+    "Xúc tác sự tạo thành F2, 6DP từ F6P",
+    "Xúc tác phản ứng phosphoryl hóa lần 1 của Glucose trong con đường đường phân"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r9m46g",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym sau đây được tìm thấy trong con đường Hexose monophosphat:",
+   "o": [
+    "Glucose -6- phosphatase",
+    "Phosphorylase",
+    "Aldolase.",
+    "Glucose – 6 - phosphat dehydrogenase"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207ra7498",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Vai trò xúc tác của Enzyme cho các phản ứng là:",
+   "o": [
+    "Tăng sự tiếp xúc giữa các phân tử cơ chất",
+    "Giảm năng lượng hoạt hóa",
+    "Tăng năng lượng hoạt hóa",
+    "Ngăn chặn các phản ứng thuận nghịch"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rtcrea",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym tạo liên kết 1-4 Glucozid trong Glycogen là:",
+   "o": [
+    "Glycongen Synthese",
+    "Enzym tạo nhánh",
+    "Amylose 1-6 Glucosidase",
+    "Phosphorylase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rixth5",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Amino transferase có coenzym:",
+   "o": [
+    "Acid pantophenic",
+    "Acid folic",
+    "Pyridoxal phosphat",
+    "Thiamin pyrophosphat"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rp2t0b",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "pH ảnh hưởng đến phản ứng xúc tác enzyme:",
+   "o": [
+    "Tăng tính linh động cơ chất",
+    "Tác dụng vào trạng thái ion hóa của phân tử enzyme",
+    "Tác dụng vào trung tâm di lập thể",
+    "Tác dụng vào phức hợp enzyme và cơ chất"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207ry65i6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phản ứng : R- R’ + HOH -> ROH + R’H được xúc tác bởi enzym:",
+   "o": [
+    "Hydrolase",
+    "Oxydoreductase",
+    "Isomerase",
+    "Transferase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rzcwoj",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme nào là dạng hoạt động trực tiếp thủy phân liên kết peptid trong dạ dày?",
+   "o": [
+    "Pepsin",
+    "Pepsinogen",
+    "Trypsinogen",
+    "Chymotrypsinogen"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r06ha6",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym xúc tác cho phản ứng thủy phân là:",
+   "o": [
+    "Lyase",
+    "Hydroxylase",
+    "Hydrolase",
+    "Isomerase"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rhkau3",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym nào sau đây xúc tác phản ứng Phosphoglyceralderhyd -> Phosphodioxyaceton:",
+   "o": [
+    "Lyase",
+    "TransFerase",
+    "Ligase",
+    "Isomerase"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207r0ar4i",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme LCAT có vai trò:",
+   "o": [
+    "Tham gia tổng hợp triglycerid",
+    "Thủy phân cholesterol ester trong HDL",
+    "Ester hóa cholesterol tự do trên HDL trong huyết tương",
+    "Tổng hợp cholesterol"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207r7sq3g",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Định nghĩa về đơn vị enzym U là:",
+   "o": [
+    "Số lượng enzym xúc tác sự biến đổi 1 mol cơ chất trong 1 phút...",
+    "Số lượng enzym xúc tác sự biến đổi 1 micromol cơ chất trong 1 phút trong những điều kiện xác định",
+    "Số lượng cơ chất bị biến đổi bởi 1 mol enzym...",
+    "Số lượng phức hợp enzym - cơ chất hình thành..."
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r8rnoj",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Khi nồng độ cơ chất bằng Km trong mô hình Michaelis–Menten, tốc độ ban đầu bằng bao nhiêu?",
+   "o": [
+    "Vmax",
+    "Vmax/2",
+    "2 x Vmax",
+    "Vmax/4"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rx0ecx",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Khi nhiệt độ phản ứng bằng nhiệt độ thích hợp (To: T optimum) của enzyme thì:",
+   "o": [
+    "Hoạt độ enzyme là cao nhất",
+    "Khả năng xúc tác bằng Km",
+    "Vận tốc xúc tác gấp đôi vận tối tối thiểu",
+    "Cơ chất bị thoái biến dễ dàng"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207re6p7k",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trung tâm dị lập thể của enzyme là:",
+   "o": [
+    "Trung tâm này có thể một phân tử nhỏ tương ứng gọi là chất tác dụng (effector) làm thay đổi cấu trúc enzyme và trung tâm hoạt động",
+    "Trung tâm này không làm thay đổi cấu trúc enzyme",
+    "Trung tâm dị lập thể dương thể hiện ở cơ chế ức chế ngược",
+    "Kiểu điều hòa dị lập thể âm"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rgqb8c",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme lyase xúc tác chủ yếu loại phản ứng nào?",
+   "o": [
+    "Thủy phân liên kết bằng nước",
+    "Tách nhóm tạo liên kết đôi hoặc cộng nhóm vào liên kết đôi",
+    "Chuyển nhóm phosphate từ ATP",
+    "Oxy hóa cơ chất bằng O2"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207ru14l7",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Tên enzym theo IUB được gọi theo nguyên tắc sau:",
+   "o": [
+    "Tên cơ chất + đuôi ase",
+    "Tên loại phản ứng + đuôi ase",
+    "Tên Coenzym + đuôi ase",
+    "Mã số + tên cơ chất + loại phản ứng + đuôi ase"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rkj7zh",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzym với ký hiệu GPT (ALAT) gọi theo danh pháp quốc tế là:",
+   "o": [
+    "2.6.1.1. Aspartat α cetoglutarat amino transferase",
+    "2.6.1.2. Alanin α cetoglutarat amino transferase",
+    "2.6.1.1. Alanin Glutamat amino transferase",
+    "2.6.1.2. Aspartat Glutamat amino transferase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r57ae4",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trung tâm hoạt động của enzym được cấu tạo bởi: 1. Các Acid amin có nhóm hóa học hoạt tính cao (-OH, -SH, -NH2...); 2. Cofactor; 3. Ion kim loại; 4. Vitamin; 5. Một số monosaccarid đặc biệt. Chọn tập hợp đúng:",
+   "o": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 2, 5",
+    "3, 4, 5."
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rbyl3g",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cofactor là:",
+   "o": [
+    "Nơi gắn cơ chất và xảy ra phản ứng trên phân tử enzym",
+    "Vùng quyết định tính đặc hiệu của enzym",
+    "Chất cộng tác với Apoenzym trong quá trình xúc tác",
+    "Các acid amin có nhóm hoạt động"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207r0pknt",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Phương trình Michaelis Menten diễn tả:",
+   "o": [
+    "Mối quan hệ giữa tốc độ phản ứng và nồng độ cơ chất",
+    "Mối quan hệ giữa tốc độ phản ứng và nồng độ enzym",
+    "Mối quan hệ giữa tốc độ phản ứng và pH môi trường",
+    "Mối quan hệ giữa nồng độ enzym và nồng độ cơ chất"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r70vln",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sulfamid có tác dụng ức chế vi khuẩn do:",
+   "o": [
+    "Ức chế tổng hợp protein",
+    "Giảm quá trình tổng hợp glucid vi khuẩn",
+    "Cạnh tranh với Acid para aminobenzoic trong tổng hợp acid folic",
+    "Kết hợp với protein màng tạo phức hợp mất tính chất sinh học"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rf8224",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Loại liên kết phosphate nào thường có năng lượng thủy phân chuẩn thấp hơn liên kết phosphoanhydride của ATP?",
+   "o": [
+    "Phosphoanhydride",
+    "Acyl phosphate",
+    "Phosphoester thông thường",
+    "Enol phosphate"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207r39syq",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất nào sau đây là chất trung gian trong chu trình acid citric:",
+   "o": [
+    "Acid pyruvic",
+    "Acid sialic",
+    "Acid acetic",
+    "Cis-aconitat"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rqnei8",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Krebs, sản phẩm biến đổi từ oxaloacetat là:",
+   "o": [
+    "Acid malic",
+    "Acid citric",
+    "Acid pyruvic",
+    "Acid succinic"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207ryg4hq",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Krebs, Fumarat là chất trung gian giữa:",
+   "o": [
+    "Citrat và Isocitrat",
+    "SuccinylCoA và Fumarat",
+    "α-Cetoglutarat và Succinat",
+    "Succinat và Malat"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rw43j7",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Krebs, Oxalosuccinat là chất trung gian giữa:",
+   "o": [
+    "Citrat và Isocitrat",
+    "SuccinylCoA và Fumarat",
+    "α-Cetoglutarat và Succinat",
+    "Iso citrat và α-Cetoglutarat"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rximgt",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cytochrome đầu tiên nhận electron trong chuỗi vận chuyển electron từ coenzyme Q là:",
+   "o": [
+    "Cytochrome a",
+    "Cytochrome c",
+    "Cytochrome b",
+    "Cytochrome c1"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rj4d66",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme xúc tác phản ứng khử amin oxy hóa glutamate, tạo α-ketoglutarate và NH4+ là:",
+   "o": [
+    "Glutamine synthetase",
+    "Alanine aminotransferase",
+    "Glutamate dehydrogenase",
+    "Aspartate aminotransferase"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rc88qt",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Năng lượng tự do tích trữ trong phân tử ATP dùng cho:",
+   "o": [
+    "Tổng hợp hóa học, hoạt động nhiệt và cơ học",
+    "Hoạt động nhiệt và cơ học, hoạt động điện",
+    "Hoạt động điện, tổng hợp hóa học",
+    "Hoạt động nhiệt và cơ học, tổng hợp hóa học, hoạt động điện"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rgvobx",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme nào xúc tác chuyển citrate thành isocitrate qua cis-aconitate trong chu trình acid citric?",
+   "o": [
+    "Aconitase",
+    "Citrate synthase",
+    "Fumarase",
+    "Succinate dehydrogenase"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r3423z",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình acid citric, acetyl-CoA ngưng tụ với chất nào để tạo citrate?",
+   "o": [
+    "Succinat",
+    "Oxaloacetat",
+    "Fumarat",
+    "Malat"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r9nq9o",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Nguyên tố tham gia trong cấu trúc của cytocrom là:",
+   "o": [
+    "Mg",
+    "Cu",
+    "Fe",
+    "Zn"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207ru3pte",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Enzyme nào là thành phần của phức hợp II trong chuỗi vận chuyển electron ở ty thể?",
+   "o": [
+    "Chymotrypsin",
+    "Succinat dehydrogenase",
+    "Pepsin",
+    "Amylase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r0pkkp",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Cơ chất đặc hiệu trong quá trình phosphoryl oxy hoá là:",
+   "o": [
+    "AMP.",
+    "ADP",
+    "UDP.",
+    "NAD."
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rmcx5d",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Xúc tác vận chuyển điện tử giữa NADH và ubiquinon yêu cầu có sự tham gia của một coenzym là:",
+   "o": [
+    "NADP",
+    "Flavoprotein",
+    "Cytochrom C1",
+    "Cytochrom a"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rnnjb8",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Krebs, sản phẩm đầu tiên được tạo ra khi acetyl CoA kết hợp với:",
+   "o": [
+    "Pyruvat",
+    "Oxalosuccinat",
+    "Oxaloacetat",
+    "α-cetoglutarat"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207r3oq9b",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Krebs, phản ứng nào tạo trực tiếp GTP (hoặc ATP) theo cơ chế phosphoryl hóa ở mức cơ chất?",
+   "o": [
+    "Citrate -> Isocitrate",
+    "Isocitrate -> α-Ketoglutarate",
+    "Succinyl-CoA -> Succinate",
+    "Succinate -> Fumarate"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rzhpth",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Điểm điều hòa quan trọng đầu tiên của chu trình Krebs xảy ra với:",
+   "o": [
+    "Fumarase",
+    "Malat dehydrogenase",
+    "Citrat syntetase",
+    "Aconitase"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rbzqq7",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Về phương diện năng lượng, chu trình Krebs có ý nghĩa quan trọng là vì:",
+   "o": [
+    "Cung cấp nhiều năng lượng cho cơ thể",
+    "Cung cấp nhiều cơ chất cho hydro",
+    "Cung cấp nhiều sản phẩm trung gian cần thiết",
+    "Là trung tâm điều hòa chuyển hóa các chất"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rdi4w9",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất có thế năng oxy hóa khử thấp nhất là:",
+   "o": [
+    "Coenzym Q",
+    "Oxy",
+    "Cyt a",
+    "NAD"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207rhjghy",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chức năng chủ yếu của cytochrome trong chuỗi hô hấp tế bào là gì?",
+   "o": [
+    "Vận chuyển electron",
+    "Vận chuyển glucose",
+    "Thủy phân protein",
+    "Dự trữ glycogen"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rp6omh",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Krebs, cơ chất cung cấp Hydro cho chuỗi hô hấp tế bào là:",
+   "o": [
+    "Citrat , isocitrat",
+    "Isocitrat , Oxalo succinat",
+    "α -Cetoglutarat, Succinat",
+    "Succinat , Fumarat"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207r0kiy1",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Quá trình nào diễn ra chủ yếu tại màng trong ty thể?",
+   "o": [
+    "Đường phân",
+    "Phosphoryl hóa oxy hóa",
+    "Tổng hợp glycogen",
+    "Tổng hợp acid béo de novo ở bào tương"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rj6j2r",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Bào quan xảy ra quá trình tổng hợp oligosaccharid và glycoprotein:",
+   "o": [
+    "Golgi",
+    "Mạng lưới nội chất trơn",
+    "Mạng lưới nội chất nhám",
+    "Peroxisom"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rcndfr",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Quá trình chuyển hóa năng lượng chủ yếu xảy ra ở:",
+   "o": [
+    "Nhân",
+    "Ti thể",
+    "Peroxisom",
+    "Tiêu thể"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rr520v",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Lipid hấp thu ở ruột non được vận chuyển ban đầu chủ yếu qua hệ bạch huyết dưới dạng nào?",
+   "o": [
+    "Glucose tự do",
+    "Chylomicron",
+    "Acid amin tự do",
+    "Glycogen"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r7rfyj",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Đặc điểm nào của glucokinase ở gan giúp gan ưu tiên phosphoryl hóa glucose khi nồng độ glucose máu tăng?",
+   "o": [
+    "Km đối với glucose tương đối cao",
+    "Km đối với glucose rất thấp",
+    "Không cần ATP",
+    "Bị ức chế trực tiếp bởi glucose-6-phosphate"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r3ytre",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong điều kiện sinh lý bình thường, cơ chất cung cấp năng lượng chủ yếu cho não là gì?",
+   "o": [
+    "Acid béo chuỗi dài",
+    "Glucose",
+    "Cholesterol",
+    "Glycogen trong neuron"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r9hr70",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong chu trình Cori, chất nào được vận chuyển từ cơ đến gan để tân tạo glucose?",
+   "o": [
+    "Lactat",
+    "Glycogen",
+    "Chylomicron",
+    "Acid béo chuỗi dài"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r26raj",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong mô mỡ trắng, enzyme nào xúc tác tái ester hóa acid béo vào glycerol-3-phosphate?",
+   "o": [
+    "Acyltransferase",
+    "DNA polymerase",
+    "Hexokinase",
+    "Pepsin"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r1x9ja",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất đóng vai trò then chốt trong điều hòa tế bào mỡ:",
+   "o": [
+    "Glucose",
+    "Acid béo",
+    "Ceton",
+    "Triglycerid"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r3ha0b",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Đặc điểm của chuyển hóa năng lượng ở cơ vân, chọn câu ĐÚNG:",
+   "o": [
+    "Cơ vân có thể sử dụng glucose và acid béo làm nguồn năng lượng",
+    "Cơ vân có glucose-6-phosphatase nên có thể giải phóng glucose tự do vào máu",
+    "Glycogen cơ có vai trò trực tiếp duy trì đường huyết lúc đói",
+    "Khi tăng tạo lactat trong cơ, pH nội bào có xu hướng tăng"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207r8k22v",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Ở người, acetyl-CoA tạo ra từ beta-oxy hóa acid béo chuỗi chẵn có đặc điểm nào?",
+   "o": [
+    "Có thể tạo glucose ròng qua chu trình citric",
+    "Không tạo glucose ròng từ hai carbon acetyl",
+    "Được chuyển trực tiếp thành pyruvat",
+    "Được chuyển trực tiếp thành oxaloacetat"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207r2ayt4",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chất trung gian nào của chu trình acid citric tham gia vào quá trình tổng hợp hem?",
+   "o": [
+    "Succinyl-CoA",
+    "Citrate",
+    "Fumarate",
+    "Malate"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rs01oe",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Quá trình dịch mã để tổng hợp chuỗi polypeptid trong tế bào nhân thực diễn ra tại cấu trúc nào sau đây?",
+   "o": [
+    "Bộ máy Golgi",
+    "Ribosom",
+    "Lysosom",
+    "Nhân tế bào"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rz8s6e",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Chuyển hóa xảy ra ở cả ti thể và bào tương:",
+   "o": [
+    "Tổng hợp Hem",
+    "Tổng hợp protein",
+    "β-oxy hóa acid béo",
+    "Tổng hợp acid mật"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rl0le1",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong cơ chế ức chế hồi tiếp, sản phẩm cuối thường tác động lên enzyme nào của con đường chuyển hóa?",
+   "o": [
+    "Enzyme điều hòa ở bước sớm hoặc bước cam kết",
+    "Enzyme cuối cùng trong mọi trường hợp",
+    "Mọi enzyme với mức độ như nhau",
+    "Chỉ enzyme phân giải ATP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207rhzo02",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Tác động điển hình của chất hoạt hóa dị lập thể dương lên enzyme là gì?",
+   "o": [
+    "Giảm hoạt tính enzyme",
+    "Tăng hoạt tính enzyme",
+    "Phá hủy trung tâm hoạt động",
+    "Cắt đứt chuỗi polypeptid"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207rfria8",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong cơ chế điều hòa hoạt động của operon Lac ở E.coli, khi môi trường không có lactose thì protein ức chế sẽ ức chế quá trình phiên mã bằng cách:",
+   "o": [
+    "Liên kết vào vùng khởi động",
+    "Liên kết vào gen điều hòa",
+    "Liên kết vào vùng vận hành",
+    "Liên kết vào vùng mã hóa"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207rprbe0",
+   "s": "mx16zchvz5w60",
+   "sh": false,
+   "q": "Trong cơ chế điều hòa hoạt động của operon Lac ở E.coli, lactose đóng vai trò của chất:",
+   "o": [
+    "Cảm ứng",
+    "Xúc tác",
+    "Ức chế",
+    "Trung gian"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207su00yv",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Kiểm soát âm khác với kiểm soát dương vì cần phải:",
+   "o": [
+    "Có sự tham gia của phân tử hoạt hóa",
+    "Gắn protein ức chế vào operator",
+    "Gắn protein hoạt hóa vào promotor",
+    "Loại bỏ co – repressor"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207sqg63c",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Tryptophan được gọi là đồng ức chế vì:",
+   "o": [
+    "Ức chế đồng thời các gen tổng hợp enzyme",
+    "Ức chế đồng thời các quá trình tổng hợp tryptophan",
+    "Ức chế đồng thời khi gắn với chất ức chế gốc",
+    "Ức chế đồng thời khi gắn vào operator"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207shopna",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Khi mức glucose trong tế bào tăng, lac operon sẽ điều hoà theo hướng:",
+   "o": [
+    "Hệ lac operon bị ức chế do cAMP-CAP giảm",
+    "Hệ lac operon được hoạt hoá do phức hệ cAMP-CAP tăng",
+    "cAMP-CAP gắn vào operator",
+    "cAMP-CAP gắn vào promoter"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207s1exr8",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trong operon lac của E. coli, gen lacZ mã hóa enzyme nào?",
+   "o": [
+    "Lactase của ruột non",
+    "β-galactosidase",
+    "Lactate dehydrogenase",
+    "Glucokinase"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207sipdzn",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Hệ tryptophan “đóng” không phiên mã được khi:",
+   "o": [
+    "Khi tryptophan gắn vào operator",
+    "Tryptophan thiếu hụt",
+    "Gen điều hòa sản xuất repressor",
+    "Tryptophan dư thừa"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207skdv66",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Trình tự nucleotide đặc biệt của một operon để enzyme RNA polymerase bám vào khởi động quá trình phiên mã được gọi là:",
+   "o": [
+    "Vùng khởi động",
+    "Gen điều hòa",
+    "Vùng vận hành",
+    "Vùng mã hoá"
+   ],
+   "a": 0
+  },
+  {
+   "id": "mx17207sq4a0g",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Hai nhà khoa học Monod và Jacob đã phát hiện ra cơ chế điều hoá hoạt động gen ở:",
+   "o": [
+    "Vi khuẩn lactic",
+    "Vi khuẩn Rhizobium",
+    "Vi khuẩn lam",
+    "Vi khuẩn E. coli"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207taw1lj",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Theo cơ chế điều hòa hoạt động của operon Lac ở E.coli, khi có mặt của lactose trong tế bào, lactose sẽ tương tác với:",
+   "o": [
+    "Enzyme phiên mã",
+    "Vùng khởi động",
+    "Protein ức chế",
+    "Vùng vận hành"
+   ],
+   "a": 2
+  },
+  {
+   "id": "mx17207tctatu",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Sản phẩm hình thành cuối cùng theo mô hình của operon Lac ở E.coli là:",
+   "o": [
+    "1 loại protein tương ứng của 3 gen Z, Y, A",
+    "3 loại protein tương ứng của 3 gen Z, Y, A",
+    "1 phân tử mRNA mang thông tin của 3 gen",
+    "3 phân tử mRNA tương ứng với 3 gen"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207tyjply",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Operator là:",
+   "o": [
+    "Đoạn mRNA gắn được protein điều hòa",
+    "Đoạn DNA chuyên biệt gắn được vào protein điều hòa",
+    "Đoạn DNA nằm trước promoter",
+    "Gen tổng hợp protein"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207tx6oi3",
+   "s": "mx16zchvz5w60",
+   "sh": false,
+   "q": "Điều hòa Lac operon có đăc điểm:",
+   "o": [
+    "Khi thiếu lactose, repressor sẽ bám vào gen cấu trúc",
+    "Chất cảm ứng của lac operon là allolactose",
+    "Khi lactose xuất hiện, lactose sẽ khởi động phiên mã",
+    "Điều hòa cảm ứng dương"
+   ],
+   "a": 1
+  },
+  {
+   "id": "mx17207tw4t9a",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Đặc điểm của điều hòa dương loại I:",
+   "o": [
+    "Gen được điều hòa bởi protein kìm hãm",
+    "Chất kìm hãm (R’) gắn vào promoter làm gen đóng",
+    "Chất kết gắn vào chất kìm hãm thành phức hợp...",
+    "Chất hoạt hóa gắn vào promoter khởi động sự phiên mã"
+   ],
+   "a": 3
+  },
+  {
+   "id": "mx17207t16mk4",
+   "s": "mx16zchvz5w60",
+   "sh": true,
+   "q": "Các chất sau trao đổi amin thành acid amin:",
+   "o": [
+    "Oxaloacetate, α cetoglutarate, pyruvate",
+    "Oxaloacetate, α cetoglutarate, serin.",
+    "Oxaloacetate, fumarate, pyruvate.",
+    "Acetyl CoA, α cetoglutarate, pyruvate."
+   ],
+   "a": 0
   }
  ]
 }
